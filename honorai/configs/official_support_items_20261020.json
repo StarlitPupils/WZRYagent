@@ -1,0 +1,55 @@
+{
+  "schema": "official-support-item-category-v1",
+  "source_url": "https://pvp.qq.com/web201605/js/item.json",
+  "source_sha256": "6ad2bd33ae1716d2030ccc0c83538c1ef475c9dfae4513f003fad03352f1b6c4",
+  "fetched_unix_s": 1792471598.097026,
+  "category": 7,
+  "game_build_match_verified": false,
+  "identification_is_proxy": true,
+  "items": [
+    {
+      "item_id": 1701,
+      "item_type": 7
+    },
+    {
+      "item_id": 1711,
+      "item_type": 7
+    },
+    {
+      "item_id": 1714,
+      "item_type": 7
+    },
+    {
+      "item_id": 1721,
+      "item_type": 7
+    },
+    {
+      "item_id": 1747,
+      "item_type": 7
+    },
+    {
+      "item_id": 1723,
+      "item_type": 7
+    },
+    {
+      "item_id": 1737,
+      "item_type": 7
+    },
+    {
+      "item_id": 1724,
+      "item_type": 7
+    },
+    {
+      "item_id": 1725,
+      "item_type": 7
+    },
+    {
+      "item_id": 1753,
+      "item_type": 7
+    },
+    {
+      "item_id": 1754,
+      "item_type": 7
+    }
+  ]
+}

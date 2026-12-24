@@ -1,0 +1,23 @@
+{
+  "generations": 1,
+  "collect_games": 1,
+  "eval_games": 2,
+  "max_steps": 8,
+  "hidden_size": 32,
+  "epochs": 1,
+  "sequence_length": 4,
+  "learning_rate": 0.0003,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy_coef": 0.01,
+  "value_coef": 0.5,
+  "max_grad_norm": 0.5,
+  "target_kl": 0.03,
+  "seed": 20261016,
+  "threads": 2,
+  "device": "cpu",
+  "algorithm": "mappo",
+  "curriculum": false,
+  "macro_period_s": 1.0
+}

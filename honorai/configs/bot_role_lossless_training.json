@@ -1,0 +1,235 @@
+{
+  "mode": "official_bot_match",
+  "difficulty": "lowest",
+  "difficulty_verified": false,
+  "stop_file": "runs/STOP_BOTS",
+  "bot_match_confirmed": true,
+  "confirmed_bot_camp": null,
+  "room_evidence": "runs/two-bot-prestart.png",
+  "experiment_mode_note": "User will select low-difficulty official 5v5 bot mode. Two AI accounts today; lobby and restart belong to user. Role proxies must remain identified or record-only, never mix unknown opponents into focused learning.",
+  "adb": "D:/MuMuPlayer/nx_main/adb.exe",
+  "decision_hz": 2,
+  "recover_collector_disconnects": true,
+  "collector_recovery": {
+    "enabled": true,
+    "guest_port": 18768,
+    "binary_sha256": "4e87d9b14c9fff4c5d452861a408262d9406e4326667c9ffbfbeedf3f09437b9"
+  },
+  "native_reward_config": "configs/native_role_reward.json",
+  "native_candidate": null,
+  "information_scope": "all_collected_information",
+  "roster": [
+    {
+      "role_id": 0,
+      "role": "clash",
+      "hero_id": 166,
+      "hero_name": "亚瑟"
+    },
+    {
+      "role_id": 1,
+      "role": "jungle",
+      "hero_id": 107,
+      "hero_name": "赵云"
+    },
+    {
+      "role_id": 2,
+      "role": "mid",
+      "hero_id": 106,
+      "hero_name": "小乔"
+    },
+    {
+      "role_id": 3,
+      "role": "farm",
+      "hero_id": 133,
+      "hero_name": "狄仁杰"
+    },
+    {
+      "role_id": 4,
+      "role": "roam",
+      "hero_id": 175,
+      "hero_name": "钟馗"
+    }
+  ],
+  "agents": [
+    {
+      "slot_id": "roam",
+      "role_id": 4,
+      "hero_id": 175,
+      "vm_index": 1,
+      "collector_directory": "/data/local/tmp/game-collector-bnd6-20261018",
+      "serial": "127.0.0.1:16416",
+      "port": 18768,
+      "enabled": true,
+      "touch_profile": "standard1600",
+      "exploratory_skill_attempts": true,
+      "utility_model": "runs/bot-low-difficulty-role-training-20261019/roam/latest-utility-model.npz",
+      "model": "runs/bot-low-difficulty-role-training-20261019/roam/latest-model.npz",
+      "skill_gestures": {
+        "1": {
+          "mode": "tap"
+        },
+        "2": {
+          "mode": "direction_drag"
+        },
+        "3": {
+          "mode": "channel_drag",
+          "duration_ms": 400,
+          "channel_wait_ms": 1800
+        }
+      },
+      "engage_distance_raw": 8000,
+      "navigation_graph": "runs/bot-low-difficulty-role-training-20261019/roam/latest-navigation.json",
+      "opponent_focus_role": "roam"
+    },
+    {
+      "slot_id": "jungle",
+      "role_id": 1,
+      "hero_id": 107,
+      "vm_index": 4,
+      "collector_directory": "/data/local/tmp/game-collector-bnd6-20261019-ai",
+      "serial": "127.0.0.1:16512",
+      "port": 18769,
+      "enabled": true,
+      "touch_profile": "standard1600",
+      "exploratory_skill_attempts": true,
+      "utility_model": "runs/bot-low-difficulty-role-training-20261019/jungle/latest-utility-model.npz",
+      "model": "runs/bot-low-difficulty-role-training-20261019/jungle/latest-model.npz",
+      "skill_gestures": {
+        "1": {
+          "mode": "direction_drag"
+        },
+        "2": {
+          "mode": "direction_drag"
+        },
+        "3": {
+          "mode": "area_drag",
+          "nominal_range_raw": 8000
+        }
+      },
+      "engage_distance_raw": 8000,
+      "navigation_graph": "runs/bot-low-difficulty-role-training-20261019/jungle/latest-navigation.json",
+      "opponent_focus_role": "jungle"
+    },
+    {
+      "slot_id": "mid",
+      "role_id": 2,
+      "hero_id": 106,
+      "enabled": false
+    },
+    {
+      "slot_id": "farm",
+      "role_id": 3,
+      "hero_id": 133,
+      "enabled": false
+    },
+    {
+      "slot_id": "clash",
+      "role_id": 0,
+      "hero_id": 166,
+      "enabled": false
+    }
+  ],
+  "touch_profiles": {
+    "standard1600": {
+      "resolution": [
+        1600,
+        900
+      ],
+      "calibrated": true,
+      "projection_calibrated": true,
+      "projection_evidence": "runs/two-bot-projection-20261019",
+      "calibration_evidence": [
+        "runs/two-bot-first-match-ui.png",
+        "runs/two-bot-first-match-ui-vm4.png"
+      ],
+      "joystick_center": [
+        0.15,
+        0.796
+      ],
+      "joystick_radius_px": 85,
+      "buttons": {
+        "recover": [
+          0.587,
+          0.9
+        ],
+        "recall": [
+          0.516,
+          0.9
+        ],
+        "summoner": [
+          0.655,
+          0.9
+        ],
+        "attack": [
+          0.919,
+          0.856
+        ],
+        "skill_1": [
+          0.747,
+          0.872
+        ],
+        "skill_2": [
+          0.81,
+          0.697
+        ],
+        "skill_3": [
+          0.913,
+          0.574
+        ]
+      },
+      "utilities": {
+        "enabled": true,
+        "calibration_evidence": "runs/utility-calibration-20261019",
+        "fountains": {
+          "1": [
+            -57673,
+            0,
+            -55764
+          ]
+        },
+        "empirical_recall_mode": 15,
+        "recall_mapping_scope": "game-12.1.1.1-controlled-UI-probe"
+      }
+    }
+  },
+  "navigation": {
+    "map_key": "kings-canyon-5v5-12.1.1.1",
+    "graph": "runs/bot-route-v2-navigation-bootstrap.json"
+  },
+  "end_screen": {
+    "defeat_reference": "data/bot-ui/defeat-reference-1600x900.png",
+    "sha256": "40438dd0910ba6bc4791ab8f524eaed3920719730b149ce7e0a311b82c352cc4",
+    "variants": [
+      {
+        "path": "data/bot-ui/defeat-reference-variant-1600x900.png",
+        "sha256": "e1bd8f4afac0ec43bc86e81a64a69aab93e28cc9b14e9a5cc3d8b54fc2fe784b"
+      },
+      {
+        "path": "data/bot-ui/defeat-reference-roam-20261020-1600x900.png",
+        "sha256": "5ff59e19107b3f22c442200a4e31ba5b47a44593914791b385793b56f2218757"
+      },
+      {
+        "path": "data/bot-ui/defeat-reference-jungle-20261020-1600x900.png",
+        "sha256": "281ef971ee832136b608accf12485cd78fef06f98e1773e4e73cb401875d6b79"
+      }
+    ],
+    "evidence_timeout_s": 30,
+    "probe_interval_s": 1,
+    "victory_variants": [
+      {
+        "path": "data/bot-ui/victory-reference-roam-20261020-1600x900.png",
+        "sha256": "c3e1270ddd7b9b1c685d69b69d19816a9adf645f6f0e6ea46970b8a49bf253bb"
+      },
+      {
+        "path": "data/bot-ui/victory-reference-jungle-20261020-1600x900.png",
+        "sha256": "da278dd5724c5d390d411760549b2b77998e48328d61cc0339b56807962a8a2c"
+      }
+    ]
+  },
+  "journal_compression": "zstd_seekable",
+  "wait_for_manual_restart": true,
+  "lobby_control_owner": "user",
+  "require_fresh_match_start": true,
+  "infer_bot_camp_from_self": true,
+  "recover_input_transport": true
+}

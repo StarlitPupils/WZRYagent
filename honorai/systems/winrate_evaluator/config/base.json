@@ -1,0 +1,9 @@
+{
+  "schema": "winrate.config.v1",
+  "maximum_snapshot_age_ms": 1500,
+  "future_skew_ms": 250,
+  "maximum_active_matches": 8,
+  "dimensions": [],
+  "fusion": {"kind": "none"},
+  "history": {"maximum_rows": 20000, "interval_ms": 500, "maximum_matches": 64}
+}

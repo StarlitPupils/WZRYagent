@@ -1,0 +1,14 @@
+{
+  "generations": 50,
+  "collect_games": 2,
+  "eval_games": 2,
+  "max_steps": 16,
+  "hidden_size": 32,
+  "epochs": 1,
+  "sequence_length": 8,
+  "device": "cpu",
+  "threads": 2,
+  "algorithm": "mappo",
+  "curriculum": true,
+  "seed": 20261016
+}

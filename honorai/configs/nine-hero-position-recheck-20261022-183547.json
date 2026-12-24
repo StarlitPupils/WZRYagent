@@ -1,0 +1,331 @@
+{
+  "mode": "spectator_observation",
+  "difficulty": "unknown_spectated_match_type",
+  "difficulty_verified": false,
+  "stop_file": "runs/STOP_BOTS",
+  "bot_match_confirmed": false,
+  "confirmed_bot_camp": null,
+  "room_evidence": "runs/two-bot-prestart.png",
+  "experiment_mode_note": "User explicitly authorized in-match Zhong Kui control; learn the other nine heroes.",
+  "adb": "D:/MuMuPlayer/nx_main/adb.exe",
+  "decision_hz": 8,
+  "recover_collector_disconnects": true,
+  "collector_recovery": {
+    "enabled": true,
+    "guest_port": 18768,
+    "binary_sha256": "68b31bd577794d7f2be402db008be8b15aaee9bbb48cb7c69e2525a307acc501"
+  },
+  "native_reward_config": "configs/native_jungle_engagement_reward.json",
+  "native_candidate": null,
+  "information_scope": "all_collected_information",
+  "consistency_audit": {
+    "enabled": true,
+    "checkpoints_game_seconds": [
+      30,
+      180,
+      420
+    ],
+    "desktop_notifications": true,
+    "save_screenshot": true,
+    "maximum_attempts": 4,
+    "retry_window_ms": 5000
+  },
+  "roster": [
+    {
+      "role_id": 0,
+      "role": "clash",
+      "hero_id": 166,
+      "hero_name": "亚瑟"
+    },
+    {
+      "role_id": 1,
+      "role": "jungle",
+      "hero_id": 107,
+      "hero_name": "赵云"
+    },
+    {
+      "role_id": 2,
+      "role": "mid",
+      "hero_id": 106,
+      "hero_name": "小乔"
+    },
+    {
+      "role_id": 3,
+      "role": "farm",
+      "hero_id": 133,
+      "hero_name": "狄仁杰"
+    },
+    {
+      "role_id": 4,
+      "role": "roam",
+      "hero_id": 175,
+      "hero_name": "钟馗"
+    }
+  ],
+  "agents": [],
+  "touch_profiles": {
+    "standard1600": {
+      "resolution": [
+        1600,
+        900
+      ],
+      "calibrated": true,
+      "projection_calibrated": true,
+      "projection_evidence": "runs/two-bot-projection-20261019",
+      "calibration_evidence": [
+        "runs/two-bot-first-match-ui.png",
+        "runs/two-bot-first-match-ui-vm4.png"
+      ],
+      "joystick_center": [
+        0.15,
+        0.796
+      ],
+      "joystick_radius_px": 85,
+      "buttons": {
+        "recover": [
+          0.587,
+          0.9
+        ],
+        "recall": [
+          0.516,
+          0.9
+        ],
+        "summoner": [
+          0.655,
+          0.9
+        ],
+        "attack": [
+          0.919,
+          0.856
+        ],
+        "skill_1": [
+          0.747,
+          0.872
+        ],
+        "skill_2": [
+          0.81,
+          0.697
+        ],
+        "skill_3": [
+          0.913,
+          0.574
+        ]
+      },
+      "utilities": {
+        "enabled": true,
+        "calibration_evidence": "runs/utility-calibration-20261019",
+        "fountains": {
+          "1": [
+            -57673,
+            0,
+            -55764
+          ]
+        },
+        "empirical_recall_mode": 15,
+        "recall_mapping_scope": "game-12.1.1.1-controlled-UI-probe"
+      },
+      "persistent_gestures": true,
+      "persistent_route_probe": true
+    }
+  },
+  "navigation": {
+    "map_key": "kings-canyon-5v5-12.1.1.1",
+    "graph": "runs/bot-route-v2-navigation-bootstrap.json"
+  },
+  "journal_compression": "zstd_seekable",
+  "wait_for_manual_restart": true,
+  "lobby_control_owner": "user",
+  "require_fresh_match_start": true,
+  "infer_bot_camp_from_self": true,
+  "recover_input_transport": true,
+  "opponent_role_identification": {
+    "require_support_equipment": true
+  },
+  "target_active_accounts": 1,
+  "observed_room_difficulty": null,
+  "performance_notes": {
+    "target_capture_hz": 20.0,
+    "capture_accounts": 1,
+    "all_four_channels_retained": true,
+    "all_decoded_fields_retained": true,
+    "fixed_interval_is_not_every_game_tick": true
+  },
+  "team_coordination": {
+    "enabled": true,
+    "apply_rule_intents": true,
+    "cross_client_frame_fusion": false,
+    "learned_policy_controls_device": false
+  },
+  "observer_binding": {
+    "slot_id": "roam",
+    "role_id": 4,
+    "hero_id": 175,
+    "vm_index": 1,
+    "collector_directory": "/data/local/tmp/game-collector-position-guard-20261022",
+    "serial": "127.0.0.1:16416",
+    "port": 18768,
+    "enabled": true,
+    "touch_profile": "standard1600",
+    "exploratory_skill_attempts": true,
+    "utility_model": "runs/bot-five-resumed-20261020-185848-scoped/roam/utility-model.npz",
+    "model": "D:\\honorAI\\runs\\nine-hero-latency-20261021-150036\\observer\\latest-control-model.npz",
+    "skill_gestures": {
+      "1": {
+        "mode": "tap"
+      },
+      "2": {
+        "mode": "direction_drag"
+      },
+      "3": {
+        "mode": "channel_drag",
+        "duration_ms": 400,
+        "channel_wait_ms": 1800
+      }
+    },
+    "engage_distance_raw": 8000,
+    "basic_attack_distance_raw": 3500,
+    "skill_attempt_ranges_raw": {
+      "1": 3000,
+      "2": 8000,
+      "3": 4500
+    },
+    "range_calibration_note": "Conservative bootstrap attempt distances; actual native cast ranges and hits remain unverified.",
+    "aim_checks": {
+      "enabled": true,
+      "require_target_in_viewport": true
+    },
+    "navigation_graph": "runs/bot-five-resumed-20261020-185848-scoped/roam/navigation.json",
+    "opponent_focus_role": "roam"
+  },
+  "operator": "human",
+  "execute": false,
+  "continuation_of_source": "D:\\honorAI\\runs\\nine-hero-position-verified-20261022-112843",
+  "continuation_snapshot": {
+    "reason": "human_confirmed_pause_reload",
+    "previous_source": "D:\\honorAI\\runs\\nine-hero-position-verified-20261022-112843",
+    "game_tick_ms": 241428,
+    "collector_restarted": false,
+    "game_input_sent": false
+  },
+  "teacher_hero_ids": [
+    166,
+    107,
+    106,
+    133,
+    108
+  ],
+  "teacher_hero_names": [
+    "亚瑟",
+    "赵云",
+    "小乔",
+    "狄仁杰",
+    "墨子"
+  ],
+  "cross_hero_teacher_note": "Mozi is a separate mentor for Zhong Kui; no automatic skill-semantic transfer.",
+  "capture_stagnation_guard": {
+    "enabled": true,
+    "seconds": 20,
+    "minimum_enemies": 3,
+    "exclude_dead_and_paused": true,
+    "exclude_zero_cooldowns": true,
+    "quarantine_affected_training_intervals": true
+  },
+  "teacher_roles_user_confirmed": false,
+  "teacher_role_confirmation": "User explicitly confirmed clash Arthur, jungle Zhao Yun, mid Xiao Qiao, farm Di Renjie, roam Mozi.",
+  "execute_control": false,
+  "demonstration_history_sources": [
+    {
+      "source": "D:\\honorAI\\runs\\advanced-human-observer-20261020-202504",
+      "output": "D:\\honorAI\\runs\\advanced-observer-gpu-20261020-202504"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\advanced-human-observer-20261020-204037",
+      "output": "D:\\honorAI\\runs\\advanced-observer-gpu-20261020-204037"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-observer-20261020-235819",
+      "output": "D:\\honorAI\\runs\\nine-hero-gpu-20261020-235819"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-display-fix-20261021-001016",
+      "output": "D:\\honorAI\\runs\\nine-hero-display-fixed-gpu-20261021-001016"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-start-latency-20261021-124132",
+      "output": "D:\\honorAI\\runs\\nine-hero-start-latency-gpu-20261021-124132"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-start-latency-20261021-125735",
+      "output": "D:\\honorAI\\runs\\nine-hero-start-latency-gpu-20261021-125735"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-latency-20261021-131623",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-131623"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-latency-20261021-133138",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-133138"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-latency-20261021-150036",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-150036"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-latency-20261021-153420",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-153420"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-latency-20261021-155516",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-155516"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-latency-20261021-174009",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-174009"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-latency-20261021-175408",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-175408"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-latency-20261021-184907",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-175408"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-latency-20261021-185354",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-185354"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-position-20261022-011340",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-185354"
+    },
+    {
+      "source": "D:\\honorAI\\runs\\nine-hero-position-verified-20261022-112843",
+      "output": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-185354"
+    }
+  ],
+  "initial_observation_candidate": "D:\\honorAI\\runs\\nine-hero-latency-gpu-20261021-175408\\latest-candidate.pt",
+  "neural_enemy_motion_advice": {
+    "enabled": false
+  },
+  "mechanics_version": 11,
+  "observation_mode": "spectator",
+  "spectator_training_group": "D:\\honorAI\\runs\\nine-hero-latency-20261021-153420",
+  "capture_hz": 20.0,
+  "resume_observed_match": {
+    "scope": [
+      1746399917504412094,
+      3516452021427333855
+    ],
+    "last_tick_ms": 241428,
+    "match_id": "D:\\honorAI\\runs\\nine-hero-position-verified-20261022-112843:2"
+  },
+  "spectator_user_confirmed_pause": {
+    "scope": [
+      1746399917504412094,
+      3516452021427333855
+    ],
+    "tick_ms": 241428,
+    "confirmed_by_user": true,
+    "expires_on_first_clock_or_scope_change": true
+  }
+}

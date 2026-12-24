@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "honor-ai-research"
+version = "1.0.0"
+description = "Five-agent recurrent MAPPO research pipeline and telemetry bridge"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "torch>=2.6", "psutil>=5.9"]
+
+[project.optional-dependencies]
+bot-live = ["Pillow>=10", "opencv-python>=4.8", "zstandard>=0.23", "psutil>=5.9"]
+
+[project.scripts]
+honor-ai = "hok_ai.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hok_ai*"]

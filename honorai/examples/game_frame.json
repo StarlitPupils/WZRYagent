@@ -1,0 +1,1296 @@
+{
+  "match_id": "example-match",
+  "frame_id": 0,
+  "monotonic_ns": 205817356617700,
+  "game_time_s": 0,
+  "patch_version": "mini-patch-v1",
+  "sim_version": "mini-arena-v1",
+  "heroes": [
+    {
+      "entity_id": 1,
+      "camp": 1,
+      "kind": "hero",
+      "x": 21.377687406100193,
+      "z": 20,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 100,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 12,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 2,
+      "camp": 1,
+      "kind": "hero",
+      "x": 21.03181761176121,
+      "z": 40,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 101,
+      "role_id": 1,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 12,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 3,
+      "camp": 1,
+      "kind": "hero",
+      "x": 19.682286323323382,
+      "z": 50,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 102,
+      "role_id": 2,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 12,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 4,
+      "camp": 1,
+      "kind": "hero",
+      "x": 19.035667001171852,
+      "z": 80,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 103,
+      "role_id": 3,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 18,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 5,
+      "camp": 1,
+      "kind": "hero",
+      "x": 20.045098885474435,
+      "z": 72,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 104,
+      "role_id": 4,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 12,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 6,
+      "camp": 2,
+      "kind": "hero",
+      "x": 79.61973654980166,
+      "z": 20,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 100,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 12,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 7,
+      "camp": 2,
+      "kind": "hero",
+      "x": 81.1351943561391,
+      "z": 40,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 101,
+      "role_id": 1,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 12,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 8,
+      "camp": 2,
+      "kind": "hero",
+      "x": 79.21325090431571,
+      "z": 50,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 102,
+      "role_id": 2,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 12,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 9,
+      "camp": 2,
+      "kind": "hero",
+      "x": 79.90638781660942,
+      "z": 80,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 103,
+      "role_id": 3,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 18,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 10,
+      "camp": 2,
+      "kind": "hero",
+      "x": 80.33352815782013,
+      "z": 72,
+      "hp": 100,
+      "max_hp": 100,
+      "hero_id": 104,
+      "role_id": 4,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "skill_targets": [
+        "enemy",
+        "direction",
+        "enemy",
+        "unknown",
+        "self"
+      ],
+      "skill_ranges": [
+        20,
+        12,
+        24,
+        0,
+        0
+      ],
+      "attack_range": 12,
+      "can_attack": true,
+      "can_recall": true,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": 101,
+      "camp": 1,
+      "kind": "base",
+      "x": 5,
+      "z": 50,
+      "hp": 300,
+      "max_hp": 300,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 120,
+      "camp": 1,
+      "kind": "tower",
+      "x": 35,
+      "z": 20,
+      "hp": 140,
+      "max_hp": 140,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 160,
+      "camp": 1,
+      "kind": "minion",
+      "x": 32,
+      "z": 20,
+      "hp": 30,
+      "max_hp": 30,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 121,
+      "camp": 1,
+      "kind": "tower",
+      "x": 35,
+      "z": 50,
+      "hp": 140,
+      "max_hp": 140,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 161,
+      "camp": 1,
+      "kind": "minion",
+      "x": 32,
+      "z": 50,
+      "hp": 30,
+      "max_hp": 30,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 122,
+      "camp": 1,
+      "kind": "tower",
+      "x": 35,
+      "z": 80,
+      "hp": 140,
+      "max_hp": 140,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 162,
+      "camp": 1,
+      "kind": "minion",
+      "x": 32,
+      "z": 80,
+      "hp": 30,
+      "max_hp": 30,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 102,
+      "camp": 2,
+      "kind": "base",
+      "x": 95,
+      "z": 50,
+      "hp": 300,
+      "max_hp": 300,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 130,
+      "camp": 2,
+      "kind": "tower",
+      "x": 65,
+      "z": 20,
+      "hp": 140,
+      "max_hp": 140,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 170,
+      "camp": 2,
+      "kind": "minion",
+      "x": 68,
+      "z": 20,
+      "hp": 30,
+      "max_hp": 30,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 131,
+      "camp": 2,
+      "kind": "tower",
+      "x": 65,
+      "z": 50,
+      "hp": 140,
+      "max_hp": 140,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 171,
+      "camp": 2,
+      "kind": "minion",
+      "x": 68,
+      "z": 50,
+      "hp": 30,
+      "max_hp": 30,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 132,
+      "camp": 2,
+      "kind": "tower",
+      "x": 65,
+      "z": 80,
+      "hp": 140,
+      "max_hp": 140,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 172,
+      "camp": 2,
+      "kind": "minion",
+      "x": 68,
+      "z": 80,
+      "hp": 30,
+      "max_hp": 30,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    },
+    {
+      "entity_id": 200,
+      "camp": 0,
+      "kind": "objective",
+      "x": 50,
+      "z": 50,
+      "hp": 160,
+      "max_hp": 160,
+      "hero_id": 0,
+      "role_id": 0,
+      "y": 0.0,
+      "alive": true,
+      "visible_to": [
+        1,
+        2
+      ],
+      "skill_cd_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "skill_valid": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "skill_targets": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "skill_ranges": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attack_range": 0.0,
+      "can_attack": false,
+      "can_recall": false,
+      "source_age_ms": 0.0,
+      "valid": true,
+      "vx": 0.0,
+      "vz": 0.0
+    }
+  ],
+  "schema_version": 1,
+  "map_size": 100.0,
+  "source_age_ms": 0.0,
+  "validity_mask": 1,
+  "winner": null,
+  "terminated": false,
+  "truncated": false,
+  "received_ns": 205817356621800
+}

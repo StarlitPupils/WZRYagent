@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.bin binary
+*.pt binary
+*.npz binary
+*.hkc binary
+*.npy binary
+*.png binary
+*.xlsx binary
+*.dll binary
+/rustup-init.exe export-ignore

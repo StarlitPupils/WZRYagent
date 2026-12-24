@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-cd /d %~dp0..
+cd /d "%~dp0"
 echo ================================================
 echo   王者荣耀 手动标注工具
 echo   操作:
@@ -14,8 +14,14 @@ echo     ESC          退出
 echo ================================================
 echo.
 echo 标注目录: temp\ann\s*.png
-echo 输出: 每张图同目录 .txt (YOLO格式)
+echo 输出: temp\annot_manual\ 下的 .txt (YOLO格式)
 echo.
 pause
-venv\Scripts\python.exe -X utf8 scripts\annotate_manual.py
+if exist ".venv\Scripts\python.exe" (
+  ".venv\Scripts\python.exe" -X utf8 scripts\annotate_manual.py %*
+) else if exist "venv\Scripts\python.exe" (
+  "venv\Scripts\python.exe" -X utf8 scripts\annotate_manual.py %*
+) else (
+  python -X utf8 scripts\annotate_manual.py %*
+)
 pause

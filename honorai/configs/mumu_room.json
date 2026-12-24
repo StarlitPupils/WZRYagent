@@ -1,0 +1,106 @@
+{
+  "emulator": "MuMu",
+  "expected_version": "6.8.7.0",
+  "install_dir": "D:/MuMuPlayer",
+  "game_package": "com.tencent.tmgp.sgame",
+  "environment_mode": "live_custom_room",
+  "accounts_available": 10,
+  "red_lineup_confirmed": true,
+  "telemetry": {
+    "mode": "existing_tool_export_pending_discovery",
+    "endpoint": null
+  },
+  "agents": [
+    {
+      "slot_id": "blue_clash",
+      "camp": 1,
+      "role_id": 0,
+      "role": "clash",
+      "hero_name": "亚瑟",
+      "hero_id": 166,
+      "vm_index": null
+    },
+    {
+      "slot_id": "blue_jungle",
+      "camp": 1,
+      "role_id": 1,
+      "role": "jungle",
+      "hero_name": "杨戬",
+      "hero_id": 178,
+      "vm_index": null
+    },
+    {
+      "slot_id": "blue_mid",
+      "camp": 1,
+      "role_id": 2,
+      "role": "mid",
+      "hero_name": "小乔",
+      "hero_id": 106,
+      "vm_index": null
+    },
+    {
+      "slot_id": "blue_farm",
+      "camp": 1,
+      "role_id": 3,
+      "role": "farm",
+      "hero_name": "狄仁杰",
+      "hero_id": 133,
+      "vm_index": null
+    },
+    {
+      "slot_id": "blue_roam",
+      "camp": 1,
+      "role_id": 4,
+      "role": "roam",
+      "hero_name": "钟馗",
+      "hero_id": 175,
+      "vm_index": null
+    },
+    {
+      "slot_id": "red_clash",
+      "camp": 2,
+      "role_id": 0,
+      "role": "clash",
+      "hero_name": "亚瑟",
+      "hero_id": 166,
+      "vm_index": null
+    },
+    {
+      "slot_id": "red_jungle",
+      "camp": 2,
+      "role_id": 1,
+      "role": "jungle",
+      "hero_name": "杨戬",
+      "hero_id": 178,
+      "vm_index": null
+    },
+    {
+      "slot_id": "red_mid",
+      "camp": 2,
+      "role_id": 2,
+      "role": "mid",
+      "hero_name": "小乔",
+      "hero_id": 106,
+      "vm_index": null
+    },
+    {
+      "slot_id": "red_farm",
+      "camp": 2,
+      "role_id": 3,
+      "role": "farm",
+      "hero_name": "狄仁杰",
+      "hero_id": 133,
+      "vm_index": null
+    },
+    {
+      "slot_id": "red_roam",
+      "camp": 2,
+      "role_id": 4,
+      "role": "roam",
+      "hero_name": "钟馗",
+      "hero_id": 175,
+      "vm_index": null
+    }
+  ],
+  "hero_id_source": "https://pvp.qq.com/web201605/js/herolist.json"
+}

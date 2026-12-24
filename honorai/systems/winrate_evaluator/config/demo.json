@@ -1,0 +1,10 @@
+{
+  "schema": "winrate.config.v1",
+  "maximum_snapshot_age_ms": 1500,
+  "maximum_active_matches": 8,
+  "dimensions": [
+    {"id":"demo_alpha","label":"示例维度 A（非游戏指标）","version":"demo-1","maximum_age_ms":1500},
+    {"id":"demo_beta","label":"示例维度 B（非游戏指标）","version":"demo-1","maximum_age_ms":1500}
+  ],
+  "fusion": {"kind":"experimental_linear","coefficients":{"demo_alpha":0.8,"demo_beta":-0.4},"bias":0}
+}

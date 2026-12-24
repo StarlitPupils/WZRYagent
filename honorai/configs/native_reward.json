@@ -1,0 +1,15 @@
+{
+  "schema": "native-reward-v1",
+  "gold_per_unit": 0.001,
+  "level_gain": 0.05,
+  "self_hp_loss": -0.2,
+  "death": -1.0,
+  "enemy_structure_hp_loss": 0.2,
+  "ally_structure_hp_loss": -0.2,
+  "stuck_per_second": -0.02,
+  "win": 5.0,
+  "loss": -5.0,
+  "maximum_gap_ms": 2000,
+  "maximum_gold_per_second": 3000,
+  "maximum_level_delta": 2
+}

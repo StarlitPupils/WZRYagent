@@ -1,0 +1,28 @@
+{
+  "WZRYagent-v1.0-observer.zip": {
+    "runs/professional-shadow-gpu-20261024-175245/latest-candidate.pt": "ab00aba6a7190edddbf270a8cd6a946819c70f988168061104e5822ffbd69c00",
+    "runs/offline-cooperative-training-20261024/gpu-continuation/candidate/candidate.pt": "ae38112e8cebda85d6ebdd7e8ef773715bed2ab2688e35d969301e9b8dc33ae6"
+  },
+  "WZRYagent-v1.0-mini.zip": {
+    "runs/dev-smoke-01/policy-r000.pt": "a3a37264421981aa43c9c9b31642e70f526008dc4494417dfddc8053ec7255c5",
+    "runs/dev-smoke-01/policy-r000.json": "2038ccb9a9d214945370f9035b92e7c6c0cde52d155c3e1b98453242d3edc822",
+    "runs/dev-smoke-01/policy-r001.pt": "722acf534e282b180499bc285d88b7b73e8a1e02170e87e521421066a1a17a0e",
+    "runs/dev-smoke-01/policy-r001.json": "c24f1159adf07ad549fca9f18f3e73970621f6772e67d4dd4fd922aa599c9a4c",
+    "runs/mappo-gpu-smoke-20261019/policy-r000.pt": "442e0e5f4bc472cedf19124bb66448ab7cb1e971b84604f25ab107418fa45f43",
+    "runs/mappo-gpu-smoke-20261019/policy-r000.json": "dbf802d823a20f7b01f14271001ea5df8f1b5f8e2b2c95b4c8f0e5567f33d057",
+    "runs/mappo-gpu-smoke-20261019/policy-r001.pt": "684e574c7cdb53b23e5e60a22b997d6f97125fd073ba012e79f788dbb0f3a49e",
+    "runs/mappo-gpu-smoke-20261019/policy-r001.json": "3d234d3f7a98df2c7ccc741591ebc18aea1517891a10d7d3868ddcaa0ff3c33d",
+    "runs/mappo-gpu-wrapper-20261019/policy-r000.pt": "442e0e5f4bc472cedf19124bb66448ab7cb1e971b84604f25ab107418fa45f43",
+    "runs/mappo-gpu-wrapper-20261019/policy-r000.json": "dbf802d823a20f7b01f14271001ea5df8f1b5f8e2b2c95b4c8f0e5567f33d057",
+    "runs/mappo-gpu-wrapper-20261019/policy-r001.pt": "684e574c7cdb53b23e5e60a22b997d6f97125fd073ba012e79f788dbb0f3a49e",
+    "runs/mappo-gpu-wrapper-20261019/policy-r001.json": "3d234d3f7a98df2c7ccc741591ebc18aea1517891a10d7d3868ddcaa0ff3c33d",
+    "runs/verification-50-generations/policy-r000.pt": "1cb069160053b8343db97bd60f0c23643dd1972641a7a57de57c2675b32f8a06",
+    "runs/verification-50-generations/policy-r000.json": "f6a7dc74a2e1701fe9b16a982446903842e2a92bdc5abc09e216f332eb70a966",
+    "runs/verification-50-generations/policy-r050.pt": "091400b5149b0511922c29fded0e2cbb1a1f7b9bc6e1c59aa67edf263c15b43b",
+    "runs/verification-50-generations/policy-r050.json": "3f08648cc9780df0703e6cb73f1bbb06c8c84b0a8910c497131d32b6c685374c",
+    "runs/verification-v2-50-generations/policy-r000.pt": "cdd014cde00b05543d31477a4125e1e403c79d118b6b61238c9af862c8d99c90",
+    "runs/verification-v2-50-generations/policy-r000.json": "d0f0306da909cfa2d092d99362315c348498642e0ca38eea4384b72fa54e4bc5",
+    "runs/verification-v2-50-generations/policy-r050.pt": "304c9577b485b339514c405fff7fb2e19445fd946a7865c06f777f178467b1de",
+    "runs/verification-v2-50-generations/policy-r050.json": "ead211288ab52608235dc136701741403e387a1308781e5e3005a3e5a45999ee"
+  }
+}

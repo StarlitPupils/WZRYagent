@@ -1,0 +1,39 @@
+{
+  "environment": "mini-arena-v1",
+  "symmetric_self_play": true,
+  "history": [
+    {
+      "generation": 1,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.03207138925790787,
+        "entropy": 3.1474807262420654,
+        "approx_kl": 0.00016065462841652334,
+        "updates": 2
+      },
+      "evaluation": {
+        "games": 2,
+        "incomplete_games": 0,
+        "wins": 1,
+        "draws": 0,
+        "decisive_games": 2,
+        "score": 1.0,
+        "score_rate": 0.5,
+        "win_rate": 0.5,
+        "wilson_95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "illegal_action_rate": 0.0,
+        "processing_p95_ms": 31.673875,
+        "opponent": "honorai/runs/mappo-gpu-wrapper-20261019/policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "honorai/runs/mappo-gpu-wrapper-20261019/policy-r000.pt",
+      "seconds": 2.1049761999747716
+    }
+  ]
+}

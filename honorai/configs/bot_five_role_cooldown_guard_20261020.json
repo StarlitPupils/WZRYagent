@@ -1,0 +1,500 @@
+{
+  "mode": "official_bot_match",
+  "difficulty": "lowest",
+  "difficulty_verified": false,
+  "stop_file": "runs/STOP_BOTS",
+  "bot_match_confirmed": true,
+  "confirmed_bot_camp": null,
+  "room_evidence": "runs/two-bot-prestart.png",
+  "experiment_mode_note": "Five AI accounts versus official bots; user owns lobby/restarts; captured unknown opponent roles remain record-only.",
+  "adb": "D:/MuMuPlayer/nx_main/adb.exe",
+  "decision_hz": 3,
+  "recover_collector_disconnects": true,
+  "collector_recovery": {
+    "enabled": true,
+    "guest_port": 18768,
+    "binary_sha256": "5abe6358c762331ec2daca22adee33bd323492128e692e29fa0c3c5f9a9a5004"
+  },
+  "native_reward_config": "configs/native_jungle_engagement_reward.json",
+  "native_candidate": null,
+  "information_scope": "all_collected_information",
+  "consistency_audit": {
+    "enabled": true,
+    "checkpoints_game_seconds": [
+      30,
+      180,
+      420
+    ],
+    "desktop_notifications": true,
+    "save_screenshot": true,
+    "maximum_attempts": 4,
+    "retry_window_ms": 5000,
+    "resume_by_slot": {
+      "roam": {
+        "scope": [
+          7895742884609883606,
+          18080856642103517587
+        ],
+        "completed": 1,
+        "match_number": 2,
+        "anchor": 0
+      },
+      "jungle": {
+        "scope": [
+          3710447991519128926,
+          16456057844329529561
+        ],
+        "completed": 1,
+        "match_number": 2,
+        "anchor": 0
+      },
+      "mid": {
+        "scope": [
+          6417347403580198835,
+          5952734248322925397
+        ],
+        "completed": 1,
+        "match_number": 2,
+        "anchor": 0
+      },
+      "farm": {
+        "scope": [
+          9122954209740600371,
+          8914929501618365445
+        ],
+        "completed": 1,
+        "match_number": 2,
+        "anchor": 0
+      },
+      "clash": {
+        "scope": [
+          4881218666940351315,
+          18362296676932677717
+        ],
+        "completed": 1,
+        "match_number": 2,
+        "anchor": 0
+      }
+    }
+  },
+  "roster": [
+    {
+      "role_id": 0,
+      "role": "clash",
+      "hero_id": 166,
+      "hero_name": "亚瑟"
+    },
+    {
+      "role_id": 1,
+      "role": "jungle",
+      "hero_id": 107,
+      "hero_name": "赵云"
+    },
+    {
+      "role_id": 2,
+      "role": "mid",
+      "hero_id": 106,
+      "hero_name": "小乔"
+    },
+    {
+      "role_id": 3,
+      "role": "farm",
+      "hero_id": 133,
+      "hero_name": "狄仁杰"
+    },
+    {
+      "role_id": 4,
+      "role": "roam",
+      "hero_id": 175,
+      "hero_name": "钟馗"
+    }
+  ],
+  "agents": [
+    {
+      "slot_id": "roam",
+      "role_id": 4,
+      "hero_id": 175,
+      "vm_index": 1,
+      "collector_directory": "/data/local/tmp/game-collector-snapshot-retry-20261020",
+      "serial": "127.0.0.1:16416",
+      "port": 18768,
+      "enabled": true,
+      "touch_profile": "standard1600",
+      "exploratory_skill_attempts": true,
+      "utility_model": "runs/bot-five-resumed-20261020-185848-scoped/roam/utility-model.npz",
+      "model": "runs/bot-five-resumed-20261020-185848-scoped/roam/opponent-model.npz",
+      "skill_gestures": {
+        "1": {
+          "mode": "tap"
+        },
+        "2": {
+          "mode": "direction_drag"
+        },
+        "3": {
+          "mode": "channel_drag",
+          "duration_ms": 400,
+          "channel_wait_ms": 1800
+        }
+      },
+      "engage_distance_raw": 8000,
+      "basic_attack_distance_raw": 3500,
+      "skill_attempt_ranges_raw": {
+        "1": 3000,
+        "2": 8000,
+        "3": 4500
+      },
+      "range_calibration_note": "Conservative bootstrap attempt distances; actual native cast ranges and hits remain unverified.",
+      "aim_checks": {
+        "enabled": true,
+        "require_target_in_viewport": true
+      },
+      "navigation_graph": "runs/bot-five-resumed-20261020-185848-scoped/roam/navigation.json",
+      "opponent_focus_role": "roam",
+      "resume_match_scope": [
+        7895742884609883606,
+        18080856642103517587
+      ]
+    },
+    {
+      "slot_id": "jungle",
+      "role_id": 1,
+      "hero_id": 107,
+      "vm_index": 4,
+      "collector_directory": "/data/local/tmp/game-collector-snapshot-retry-20261020",
+      "serial": "127.0.0.1:16512",
+      "port": 18769,
+      "enabled": true,
+      "touch_profile": "standard1600",
+      "exploratory_skill_attempts": true,
+      "utility_model": "runs/bot-five-resumed-20261020-185848-scoped/jungle/utility-model.npz",
+      "model": "runs/bot-five-resumed-20261020-185848-scoped/jungle/opponent-model.npz",
+      "skill_gestures": {
+        "1": {
+          "mode": "direction_drag"
+        },
+        "2": {
+          "mode": "direction_drag"
+        },
+        "3": {
+          "mode": "area_drag",
+          "nominal_range_raw": 8000
+        }
+      },
+      "engage_distance_raw": 8000,
+      "navigation_graph": "runs/bot-five-resumed-20261020-185848-scoped/jungle/navigation.json",
+      "opponent_focus_role": "jungle",
+      "jungle_tactics": {
+        "enabled": true,
+        "gank_radius_raw": 14000,
+        "react_radius_raw": 6500,
+        "maximum_chase_ms": 6000,
+        "chase_cooldown_ms": 8000
+      },
+      "basic_attack_distance_raw": 3500,
+      "skill_attempt_ranges_raw": {
+        "1": 6500,
+        "2": 4500,
+        "3": 8000
+      },
+      "range_calibration_note": "Conservative bootstrap attempt distances in raw coordinates; not verified actual game ranges or hit acceptance.",
+      "resume_match_scope": [
+        3710447991519128926,
+        16456057844329529561
+      ]
+    },
+    {
+      "slot_id": "mid",
+      "role_id": 2,
+      "hero_id": 106,
+      "enabled": true,
+      "vm_index": 2,
+      "serial": "127.0.0.1:16448",
+      "port": 18771,
+      "touch_profile": "standard1600",
+      "opponent_focus_role": "mid",
+      "exploratory_skill_attempts": true,
+      "aim_checks": {
+        "enabled": true,
+        "require_target_in_viewport": true
+      },
+      "skill_gestures": {
+        "1": {
+          "mode": "direction_drag"
+        },
+        "2": {
+          "mode": "area_drag",
+          "nominal_range_raw": 6500
+        },
+        "3": {
+          "mode": "tap"
+        }
+      },
+      "engage_distance_raw": 6500,
+      "basic_attack_distance_raw": 5000,
+      "skill_attempt_ranges_raw": {
+        "1": 6500,
+        "2": 6500,
+        "3": 5500
+      },
+      "range_calibration_note": "Conservative bootstrap distances; Xiao Qiao actual range, direction and hit acceptance require in-match verification.",
+      "collector_directory": "/data/local/tmp/game-collector-snapshot-retry-20261020",
+      "model": "runs/bot-five-resumed-20261020-185848-scoped/mid/opponent-model.npz",
+      "utility_model": "runs/bot-five-resumed-20261020-185848-scoped/mid/utility-model.npz",
+      "navigation_graph": "runs/bot-five-resumed-20261020-185848-scoped/mid/navigation.json",
+      "resume_match_scope": [
+        6417347403580198835,
+        5952734248322925397
+      ]
+    },
+    {
+      "slot_id": "farm",
+      "role_id": 3,
+      "hero_id": 133,
+      "enabled": true,
+      "vm_index": 0,
+      "serial": "127.0.0.1:16384",
+      "port": 18770,
+      "touch_profile": "standard1600",
+      "exploratory_skill_attempts": true,
+      "opponent_focus_role": "farm",
+      "aim_checks": {
+        "enabled": true,
+        "require_target_in_viewport": true
+      },
+      "skill_gestures": {
+        "1": {
+          "mode": "direction_drag"
+        },
+        "2": {
+          "mode": "tap"
+        },
+        "3": {
+          "mode": "direction_drag"
+        }
+      },
+      "engage_distance_raw": 6500,
+      "basic_attack_distance_raw": 6000,
+      "skill_attempt_ranges_raw": {
+        "1": 6500,
+        "2": 2500,
+        "3": 6500
+      },
+      "range_calibration_note": "Conservative bootstrap distances; actual cast ranges and hit acceptance remain unverified.",
+      "collector_directory": "/data/local/tmp/game-collector-snapshot-retry-20261020",
+      "model": "runs/bot-five-resumed-20261020-185848-scoped/farm/opponent-model.npz",
+      "utility_model": "runs/bot-five-resumed-20261020-185848-scoped/farm/utility-model.npz",
+      "navigation_graph": "runs/bot-five-resumed-20261020-185848-scoped/farm/navigation.json",
+      "resume_match_scope": [
+        9122954209740600371,
+        8914929501618365445
+      ]
+    },
+    {
+      "slot_id": "clash",
+      "role_id": 0,
+      "hero_id": 166,
+      "vm_index": 3,
+      "serial": "127.0.0.1:16480",
+      "port": 18772,
+      "enabled": true,
+      "touch_profile": "standard1600",
+      "opponent_focus_role": "clash",
+      "collector_directory": "/data/local/tmp/game-collector-snapshot-retry-20261020",
+      "model": "runs/bot-five-resumed-20261020-185848-scoped/clash/opponent-model.npz",
+      "navigation_graph": "runs/bot-five-resumed-20261020-185848-scoped/clash/navigation.json",
+      "exploratory_skill_attempts": true,
+      "skill_gestures": {
+        "1": {
+          "mode": "tap"
+        },
+        "2": {
+          "mode": "tap"
+        },
+        "3": {
+          "mode": "tap"
+        }
+      },
+      "aim_checks": {
+        "enabled": true,
+        "require_target_in_viewport": true
+      },
+      "engage_distance_raw": 5000,
+      "basic_attack_distance_raw": 3500,
+      "skill_attempt_ranges_raw": {
+        "1": 3500,
+        "2": 3500,
+        "3": 4500
+      },
+      "range_calibration_note": "Conservative initial attempt distances; Arthur target selection, actual ranges and successful hits remain unverified.",
+      "utility_model": "runs/bot-five-resumed-20261020-185848-scoped/clash/utility-model.npz",
+      "resume_match_scope": [
+        4881218666940351315,
+        18362296676932677717
+      ]
+    }
+  ],
+  "touch_profiles": {
+    "standard1600": {
+      "resolution": [
+        1600,
+        900
+      ],
+      "calibrated": true,
+      "projection_calibrated": true,
+      "projection_evidence": "runs/two-bot-projection-20261019",
+      "calibration_evidence": [
+        "runs/two-bot-first-match-ui.png",
+        "runs/two-bot-first-match-ui-vm4.png"
+      ],
+      "joystick_center": [
+        0.15,
+        0.796
+      ],
+      "joystick_radius_px": 85,
+      "buttons": {
+        "recover": [
+          0.587,
+          0.9
+        ],
+        "recall": [
+          0.516,
+          0.9
+        ],
+        "summoner": [
+          0.655,
+          0.9
+        ],
+        "attack": [
+          0.919,
+          0.856
+        ],
+        "skill_1": [
+          0.747,
+          0.872
+        ],
+        "skill_2": [
+          0.81,
+          0.697
+        ],
+        "skill_3": [
+          0.913,
+          0.574
+        ]
+      },
+      "utilities": {
+        "enabled": true,
+        "calibration_evidence": "runs/utility-calibration-20261019",
+        "fountains": {
+          "1": [
+            -57673,
+            0,
+            -55764
+          ]
+        },
+        "empirical_recall_mode": 15,
+        "recall_mapping_scope": "game-12.1.1.1-controlled-UI-probe"
+      },
+      "persistent_gestures": true,
+      "persistent_route_probe": true
+    }
+  },
+  "navigation": {
+    "map_key": "kings-canyon-5v5-12.1.1.1",
+    "graph": "runs/bot-route-v2-navigation-bootstrap.json"
+  },
+  "end_screen": {
+    "defeat_reference": "data/bot-ui/defeat-reference-1600x900.png",
+    "sha256": "40438dd0910ba6bc4791ab8f524eaed3920719730b149ce7e0a311b82c352cc4",
+    "variants": [
+      {
+        "path": "data/bot-ui/defeat-reference-variant-1600x900.png",
+        "sha256": "e1bd8f4afac0ec43bc86e81a64a69aab93e28cc9b14e9a5cc3d8b54fc2fe784b"
+      },
+      {
+        "path": "data/bot-ui/defeat-reference-roam-20261020-1600x900.png",
+        "sha256": "5ff59e19107b3f22c442200a4e31ba5b47a44593914791b385793b56f2218757"
+      },
+      {
+        "path": "data/bot-ui/defeat-reference-jungle-20261020-1600x900.png",
+        "sha256": "281ef971ee832136b608accf12485cd78fef06f98e1773e4e73cb401875d6b79"
+      }
+    ],
+    "evidence_timeout_s": 30,
+    "probe_interval_s": 1,
+    "victory_variants": [
+      {
+        "path": "data/bot-ui/victory-reference-roam-20261020-1600x900.png",
+        "sha256": "c3e1270ddd7b9b1c685d69b69d19816a9adf645f6f0e6ea46970b8a49bf253bb"
+      },
+      {
+        "path": "data/bot-ui/victory-reference-jungle-20261020-1600x900.png",
+        "sha256": "da278dd5724c5d390d411760549b2b77998e48328d61cc0339b56807962a8a2c"
+      }
+    ]
+  },
+  "journal_compression": "zstd_seekable",
+  "wait_for_manual_restart": true,
+  "lobby_control_owner": "user",
+  "require_fresh_match_start": true,
+  "infer_bot_camp_from_self": true,
+  "recover_input_transport": true,
+  "opponent_role_identification": {
+    "require_support_equipment": true
+  },
+  "target_active_accounts": 5,
+  "observed_room_difficulty": {
+    "label": "人机模式-标准-难度2",
+    "source": "runs/four-account-readiness-20261020/vm2-before-activation.png",
+    "independently_mapped_to_lowest": false
+  },
+  "performance_notes": {
+    "cpu_blas_threads": 1,
+    "max_decisions_per_second_per_account": 3,
+    "journal_fields_removed": false,
+    "wire_sampling_reduced": false,
+    "gesture_durations_changed": false,
+    "recording_mode": "same level 6 lossless independently indexed blocks",
+    "input_game_effect_latency_verified": false
+  },
+  "team_coordination": {
+    "enabled": true,
+    "apply_rule_intents": true,
+    "cross_client_frame_fusion": false,
+    "learned_policy_controls_device": false
+  },
+  "team_training": {
+    "enabled": true,
+    "every_batches": 3,
+    "epochs": 20,
+    "batch_size": 32,
+    "feature_chunks_resident_maximum": 2,
+    "require_verified_on_policy_rollout_for_MAPPO": true,
+    "history_datasets": [
+      "D:\\honorAI\\runs\\five-role-cooperative-validation-20261020\\roam-team",
+      "D:\\honorAI\\runs\\five-role-cooperative-validation-20261020\\jungle-team",
+      "D:\\honorAI\\runs\\five-role-cooperative-validation-20261020\\mid-team",
+      "D:\\honorAI\\runs\\five-role-cooperative-validation-20261020\\farm-team",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000001\\cache\\team-0-clash",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000001\\cache\\team-1-farm",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000001\\cache\\team-2-jungle",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000001\\cache\\team-3-mid",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000001\\cache\\team-4-roam",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000002\\cache\\team-0-clash",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000002\\cache\\team-1-farm",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000002\\cache\\team-2-jungle",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000002\\cache\\team-3-mid",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000002\\cache\\team-4-roam",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000003\\cache\\team-0-clash",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000003\\cache\\team-1-farm",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000003\\cache\\team-2-mid",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000004\\cache\\team-0-clash",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000004\\cache\\team-1-farm",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000004\\cache\\team-2-jungle",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000004\\cache\\team-3-mid",
+      "D:\\honorAI\\runs\\automatic-five-cooperative-release-20261020\\batch-000004\\cache\\team-4-roam"
+    ],
+    "initial_shadow_candidate": "D:\\honorAI\\runs\\five-offline-continuation-20261020\\cooperative-candidate-curated\\candidate.pt",
+    "action_exclusions": "D:\\honorAI\\runs\\five-offline-continuation-20261020\\action-exclusions.json"
+  },
+  "readiness_note": "Offline prepared only; user restores emulators/lobby. Recheck running instances, ports and hero bindings before a fresh output directory is started."
+}

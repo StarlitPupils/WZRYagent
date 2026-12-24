@@ -1,0 +1,17 @@
+{
+  "visual_review": "Both first captures display Chinese victory; independent second captures retained for validation, not templates",
+  "reference_variants": [
+    {
+      "path": "data/bot-ui/victory-reference-roam-20261020-1600x900.png",
+      "sha256": "c3e1270ddd7b9b1c685d69b69d19816a9adf645f6f0e6ea46970b8a49bf253bb"
+    },
+    {
+      "path": "data/bot-ui/victory-reference-jungle-20261020-1600x900.png",
+      "sha256": "da278dd5724c5d390d411760549b2b77998e48328d61cc0339b56807962a8a2c"
+    }
+  ],
+  "source": "runs/end-evidence-handoff-20261020",
+  "threshold": 0.94,
+  "defeat_threshold": 0.9,
+  "one_match_two_views_not_independent_matches": true
+}

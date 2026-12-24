@@ -1,0 +1,2705 @@
+{
+  "schema": 1,
+  "game_layout": "sgame-12.1.1.1",
+  "catalog_date": "2026-10-16",
+  "sources": {
+    "heroes": "https://pvp.qq.com/web201605/js/herolist.json",
+    "summoners": "https://pvp.qq.com/web201605/js/summoner.json",
+    "actor_type_enum": "installed global-metadata.dat v29, CoreDef.ActorTypeDef",
+    "skill_slot_enum": "installed global-metadata.dat v29, CoreDef.SkillSlotType",
+    "actor_type_offset": "actor+0x30 matched all four real entity groups against metadata enum",
+    "move_speed": "position component+0xAC divided by10; UI483 and raw4830, hero-attributes.png",
+    "projection": "original main 0x111A318..3E8; xyz/1000 and column-major matrix; screen comparison",
+    "resource_timer": "506 recorded real samples, five complete observed 70s/90s resource cycles; resource-cycle-verification.json",
+    "runtime_units": "active ActorManager registry -> ActorConfig._cachedLinker -> ActorLinker.TheStaticData.ResInfo",
+    "client_visibility": "runtime FieldInfo and get_Visible/get_RealMeshVisible instruction checks",
+    "client_buffs": "BuffLinkerComponent.SpawnedBuffList; BuffLinker getters and active CWatchFormLogic constants",
+    "logic_clock": "actual GetFrameTick AOT -> checked Singleton<FrameSynchr> -> LogicFrameTick; UI13:12 matches792s",
+    "client_extended_values": "checked ValueLinkerComponent/EnergyLogic/ObjLinkerWrapper/SkillSlotLinker/SkillLinker FieldInfo and live values"
+  },
+  "source_sha256": {
+    "official-herolist.json": "b64ad4ea3c86c83b2540b9b433854218a60d07cc912a62aeaf1d40b95b2959a2",
+    "official-summoner.json": "87c0b254b035836d208641658e5daaf765452edeed98da445668f25668d6457e",
+    "global-metadata.dat": "5e66b7a0597679b6ef0383755eee4adb60a71f15a87a6fab91582eaa7f85a3a7",
+    "active_metadata": "cacd7c4f1ee14545925dd268fcafd1a6aaf2e0a67a1fd47541e8f46d78e7ffa4",
+    "observed_unit_catalog": "892a227abc00b80f55bc0c02c1824aa1e4816073151944c8afbd7bf956b8a7d8"
+  },
+  "heroes": {
+    "105": {
+      "name": "廉颇",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/105.shtml",
+      "ability_names_in_page_order": [
+        "勇士之魂",
+        "爆裂冲撞",
+        "熔岩重击",
+        "天崩地裂",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "106": {
+      "name": "小乔",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/106.shtml",
+      "ability_names_in_page_order": [
+        "治愈微笑",
+        "绽放之舞",
+        "甜蜜恋风",
+        "星华缭乱",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "107": {
+      "name": "赵云",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/107.shtml",
+      "ability_names_in_page_order": [
+        "龙鸣",
+        "惊雷之龙",
+        "破云之龙",
+        "天翔之龙",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "108": {
+      "name": "墨子",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/108.shtml",
+      "ability_names_in_page_order": [
+        "兼爱非攻",
+        "和平漫步",
+        "机关重炮",
+        "墨守成规",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "109": {
+      "name": "妲己",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/109.shtml",
+      "ability_names_in_page_order": [
+        "失心",
+        "灵魂冲击",
+        "偶像魅力",
+        "女王崇拜",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "110": {
+      "name": "嬴政",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/110.shtml",
+      "ability_names_in_page_order": [
+        "王者审判",
+        "王者惩戒",
+        "王者守御",
+        "至尊王权",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "111": {
+      "name": "孙尚香",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/111.shtml",
+      "ability_names_in_page_order": [
+        "活力迸发",
+        "翻滚突袭",
+        "红莲爆弹",
+        "究极弩炮",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "112": {
+      "name": "鲁班七号",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/112.shtml",
+      "ability_names_in_page_order": [
+        "火力压制",
+        "河豚手雷",
+        "无敌鲨嘴炮",
+        "空中支援",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "113": {
+      "name": "庄周",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/113.shtml",
+      "ability_names_in_page_order": [
+        "自然意志",
+        "化蝶",
+        "蝴蝶效应",
+        "天人合一",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "114": {
+      "name": "刘禅",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/114.shtml",
+      "ability_names_in_page_order": [
+        "磁力屏障",
+        "小霸王护盾",
+        "机关魔爪",
+        "暴走熊猫",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "115": {
+      "name": "高渐离",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/115.shtml",
+      "ability_names_in_page_order": [
+        "哀歌",
+        "狂歌",
+        "离歌",
+        "魔音贯耳",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "116": {
+      "name": "阿轲",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/116.shtml",
+      "ability_names_in_page_order": [
+        "死吻",
+        "弧光",
+        "瞬华",
+        "幻舞",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "117": {
+      "name": "钟无艳",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/117.shtml",
+      "ability_names_in_page_order": [
+        "石之炼金",
+        "狂飙突进",
+        "震慑打击",
+        "飓风之锤",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "118": {
+      "name": "孙膑",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/118.shtml",
+      "ability_names_in_page_order": [
+        "时间沙漏",
+        "时空爆弹",
+        "时之波动",
+        "时光流逝",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "119": {
+      "name": "扁鹊",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/119.shtml",
+      "ability_names_in_page_order": [
+        "恶德医疗",
+        "致命灵药",
+        "善恶诊断",
+        "生命主宰",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "167": {
+      "name": "孙悟空",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/167.shtml",
+      "ability_names_in_page_order": [
+        "大圣神威",
+        "护身咒法",
+        "斗战冲锋",
+        "如意金箍",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "549": {
+      "name": "心魔六耳",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/549.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "120": {
+      "name": "白起",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/120.shtml",
+      "ability_names_in_page_order": [
+        "反击之镰",
+        "血之回响",
+        "死神之镰",
+        "傲慢嘲讽",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "121": {
+      "name": "芈月",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/121.shtml",
+      "ability_names_in_page_order": [
+        "永生之血",
+        "痛苦冲击",
+        "幻翼仆从",
+        "暗影之月",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "123": {
+      "name": "吕布",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/123.shtml",
+      "ability_names_in_page_order": [
+        "饕餮血统",
+        "方天画斩",
+        "贪狼之握",
+        "魔神降世",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "124": {
+      "name": "周瑜",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/124.shtml",
+      "ability_names_in_page_order": [
+        "引燃",
+        "东风浩荡",
+        "流火之矢",
+        "烽火赤壁",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "126": {
+      "name": "夏侯惇",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/126.shtml",
+      "ability_names_in_page_order": [
+        "噬目",
+        "豪气斩",
+        "龙卷闪",
+        "不羁之刃",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "127": {
+      "name": "甄姬",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/127.shtml",
+      "ability_names_in_page_order": [
+        "凝泪成冰",
+        "泪如泉涌",
+        "叹息水流",
+        "洛神降临",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "128": {
+      "name": "曹操",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/128.shtml",
+      "ability_names_in_page_order": [
+        "争霸",
+        "霸道之刃",
+        "纵横天下",
+        "浴血枭雄",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "129": {
+      "name": "典韦",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/129.shtml",
+      "ability_names_in_page_order": [
+        "激怒",
+        "红眼",
+        "狂暴",
+        "嗜血",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "130": {
+      "name": "宫本武藏",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/130.shtml",
+      "ability_names_in_page_order": [
+        "二天一流",
+        "空明斩",
+        "神速",
+        "一决生死",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "131": {
+      "name": "李白",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/131.shtml",
+      "ability_names_in_page_order": [
+        "侠客行",
+        "将进酒",
+        "神来之笔",
+        "青莲剑歌",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "132": {
+      "name": "马可波罗",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/132.shtml",
+      "ability_names_in_page_order": [
+        "连锁反应",
+        "华丽左轮",
+        "漫游之枪",
+        "狂热弹幕",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "133": {
+      "name": "狄仁杰",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/133.shtml",
+      "ability_names_in_page_order": [
+        "迅捷",
+        "六令追凶",
+        "逃脱",
+        "王朝密令",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "134": {
+      "name": "达摩",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/134.shtml",
+      "ability_names_in_page_order": [
+        "真言·心经",
+        "真言·无相",
+        "真言·明王",
+        "真言·普渡",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "135": {
+      "name": "项羽",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/135.shtml",
+      "ability_names_in_page_order": [
+        "陷阵之志",
+        "无畏冲锋",
+        "破釜沉舟",
+        "霸王斩",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "136": {
+      "name": "武则天",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/136.shtml",
+      "ability_names_in_page_order": [
+        "天命之女",
+        "女帝辉光",
+        "女帝威严",
+        "生杀予夺",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "139": {
+      "name": "老夫子",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/139.shtml",
+      "ability_names_in_page_order": [
+        "师道尊严",
+        "圣人训诫",
+        "举一反三",
+        "圣人之威",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "140": {
+      "name": "关羽",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/140.shtml",
+      "ability_names_in_page_order": [
+        "一骑当千",
+        "单刀赴会",
+        "青龙偃月",
+        "刀锋铁骑",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "141": {
+      "name": "貂蝉",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/141.shtml",
+      "ability_names_in_page_order": [
+        "语·花印",
+        "落·红雨",
+        "缘·心结",
+        "绽·风华",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "142": {
+      "name": "安琪拉",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/142.shtml",
+      "ability_names_in_page_order": [
+        "咒术火焰",
+        "火球术",
+        "混沌火种",
+        "炽热光辉",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "144": {
+      "name": "程咬金",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/144.shtml",
+      "ability_names_in_page_order": [
+        "舍生忘死",
+        "爆裂双斧",
+        "激热回旋",
+        "正义潜能",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "146": {
+      "name": "露娜",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/146.shtml",
+      "ability_names_in_page_order": [
+        "月光之舞",
+        "弦月斩",
+        "炙热剑芒",
+        "新月突击",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "148": {
+      "name": "姜子牙",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/148.shtml",
+      "ability_names_in_page_order": [
+        "封神",
+        "神力封印",
+        "打神之罚",
+        "天人法则",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "149": {
+      "name": "刘邦",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/149.shtml",
+      "ability_names_in_page_order": [
+        "君主野望",
+        "霸业之盾",
+        "双重恐吓",
+        "统御战场",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "150": {
+      "name": "韩信",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/150.shtml",
+      "ability_names_in_page_order": [
+        "杀意之枪",
+        "无情冲锋",
+        "背水一战",
+        "国士无双",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "152": {
+      "name": "王昭君",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/152.shtml",
+      "ability_names_in_page_order": [
+        "冰封之心",
+        "凋零冰晶",
+        "禁锢寒霜",
+        "凛冬已至",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "153": {
+      "name": "兰陵王",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/153.shtml",
+      "ability_names_in_page_order": [
+        "秘技·极意",
+        "秘技·分身",
+        "秘技·影蚀",
+        "秘技·暗袭",
+        "秘技·隐匿"
+      ],
+      "ability_page_error": null
+    },
+    "154": {
+      "name": "花木兰",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/154.shtml",
+      "ability_names_in_page_order": [
+        "长城巡守者",
+        "空裂斩",
+        "旋舞之华",
+        "绽放刀锋",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "156": {
+      "name": "张良",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/156.shtml",
+      "ability_names_in_page_order": [
+        "言灵·咒令",
+        "言灵·壁垒",
+        "言灵·命数",
+        "言灵·操纵",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "157": {
+      "name": "不知火舞",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/157.shtml",
+      "ability_names_in_page_order": [
+        "忍蜂",
+        "飞翔龙炎阵",
+        "花蝶扇",
+        "必杀·忍蜂",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "162": {
+      "name": "娜可露露",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/162.shtml",
+      "ability_names_in_page_order": [
+        "流刀舞术",
+        "飞鹰攻击",
+        "风之刃",
+        "飞鹰急袭",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "163": {
+      "name": "橘右京",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/163.shtml",
+      "ability_names_in_page_order": [
+        "秘剑胧刀",
+        "燕返",
+        "居合",
+        "细雪",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "166": {
+      "name": "亚瑟",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/166.shtml",
+      "ability_names_in_page_order": [
+        "圣光守护",
+        "誓约之盾",
+        "回旋打击",
+        "圣剑裁决",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "168": {
+      "name": "牛魔",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/168.shtml",
+      "ability_names_in_page_order": [
+        "强力援护",
+        "咆哮之斧",
+        "横行霸道",
+        "山崩地裂",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "169": {
+      "name": "后羿",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/169.shtml",
+      "ability_names_in_page_order": [
+        "惩戒射击",
+        "多重箭矢",
+        "落日余晖",
+        "灼日之矢",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "170": {
+      "name": "刘备",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/170.shtml",
+      "ability_names_in_page_order": [
+        "强化霰弹",
+        "双重射击",
+        "身先士卒",
+        "以德服人",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "171": {
+      "name": "张飞",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/171.shtml",
+      "ability_names_in_page_order": [
+        "黑暗潜能",
+        "画地为牢",
+        "守护机关",
+        "狂兽血性",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "173": {
+      "name": "李元芳",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/173.shtml",
+      "ability_names_in_page_order": [
+        "密探谛听",
+        "谍影重重",
+        "刃遁",
+        "无间刃风",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "174": {
+      "name": "虞姬",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/174.shtml",
+      "ability_names_in_page_order": [
+        "树神护佑",
+        "楚歌起",
+        "大风来",
+        "阵前舞",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "175": {
+      "name": "钟馗",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/175.shtml",
+      "ability_names_in_page_order": [
+        "制裁仪式",
+        "虚空清道者",
+        "湮灭之锁",
+        "轮回吞噬",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "178": {
+      "name": "杨戬",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/178.shtml",
+      "ability_names_in_page_order": [
+        "神智侵蚀",
+        "逆转乾坤",
+        "虚妄破灭",
+        "根源之目",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "183": {
+      "name": "雅典娜",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/183.shtml",
+      "ability_names_in_page_order": [
+        "真神觉醒",
+        "神圣进军",
+        "贯穿之枪",
+        "敬畏圣盾",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "184": {
+      "name": "蔡文姬",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/184.shtml",
+      "ability_names_in_page_order": [
+        "长歌行",
+        "思无邪",
+        "胡笳乐",
+        "忘忧曲",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "186": {
+      "name": "太乙真人",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/186.shtml",
+      "ability_names_in_page_order": [
+        "黄金闪闪",
+        "意外事故",
+        "第三只手",
+        "大变活人",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "180": {
+      "name": "哪吒",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/180.shtml",
+      "ability_names_in_page_order": [
+        "炙炼火种",
+        "火焰三尖枪",
+        "混天绫·束",
+        "乾坤·天降",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "190": {
+      "name": "诸葛亮",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/190.shtml",
+      "ability_names_in_page_order": [
+        "策谋之刻",
+        "东风破袭",
+        "时空穿梭",
+        "元气弹",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "192": {
+      "name": "黄忠",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/192.shtml",
+      "ability_names_in_page_order": [
+        "炮手燃魂",
+        "追击潜能",
+        "警戒地雷",
+        "重装炮台",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "191": {
+      "name": "大乔",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/191.shtml",
+      "ability_names_in_page_order": [
+        "川流不息",
+        "鲤跃之潮",
+        "宿命之海",
+        "绝断之桥",
+        "漩涡之门"
+      ],
+      "ability_page_error": null
+    },
+    "187": {
+      "name": "东皇太一",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/187.shtml",
+      "ability_names_in_page_order": [
+        "暗冕之噬",
+        "日蚀祭典",
+        "曜龙烛兆",
+        "堕神契约",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "182": {
+      "name": "干将莫邪",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/182.shtml",
+      "ability_names_in_page_order": [
+        "比翼同心",
+        "护主邪冢",
+        "雌雄双剑·近",
+        "雌雄双剑·远",
+        "剑来"
+      ],
+      "ability_page_error": null
+    },
+    "189": {
+      "name": "鬼谷子",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/189.shtml",
+      "ability_names_in_page_order": [
+        "纵横兵法",
+        "先知·神隐",
+        "万物有灵",
+        "先知·雾隐",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "193": {
+      "name": "铠",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/193.shtml",
+      "ability_names_in_page_order": [
+        "修罗之魂",
+        "回旋之刃",
+        "极刃风暴",
+        "不灭魔躯",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "196": {
+      "name": "百里守约",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/196.shtml",
+      "ability_names_in_page_order": [
+        "瞄准",
+        "静谧之眼",
+        "狂风之息",
+        "逃脱",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "195": {
+      "name": "百里玄策",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/195.shtml",
+      "ability_names_in_page_order": [
+        "狂热序章",
+        "神乎钩镰",
+        "梦魇钩锁",
+        "瞬镰闪",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "194": {
+      "name": "苏烈",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/194.shtml",
+      "ability_names_in_page_order": [
+        "不屈铁壁",
+        "烽烟踏破",
+        "所向披靡",
+        "豪烈万军",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "198": {
+      "name": "梦奇",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/198.shtml",
+      "ability_names_in_page_order": [
+        "食梦",
+        "梦境萦绕",
+        "梦力泡泡",
+        "梦境环游",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "179": {
+      "name": "女娲",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/179.shtml",
+      "ability_names_in_page_order": [
+        "辉煌指引",
+        "指令：放射",
+        "指令：创造",
+        "指令：迁跃",
+        "指令：毁灭"
+      ],
+      "ability_page_error": null
+    },
+    "501": {
+      "name": "明世隐",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/501.shtml",
+      "ability_names_in_page_order": [
+        "大吉大利",
+        "临卦·无忧",
+        "师卦·飞翼",
+        "泰卦·长生",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "199": {
+      "name": "公孙离",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/199.shtml",
+      "ability_names_in_page_order": [
+        "晚云落",
+        "岑中归月",
+        "霜叶舞",
+        "孤鹜断霞",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "176": {
+      "name": "杨玉环",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/176.shtml",
+      "ability_names_in_page_order": [
+        "惊鸿调",
+        "霓裳曲",
+        "胡旋乐",
+        "长恨歌",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "502": {
+      "name": "裴擒虎",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/502.shtml",
+      "ability_names_in_page_order": [
+        "寸劲",
+        "冲拳式",
+        "气守式",
+        "虎啸风生",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "197": {
+      "name": "弈星",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/197.shtml",
+      "ability_names_in_page_order": [
+        "气合",
+        "飞攻",
+        "镇神",
+        "万变之局",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "503": {
+      "name": "狂铁",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/503.shtml",
+      "ability_names_in_page_order": [
+        "无畏战车",
+        "碎裂之刃",
+        "强袭风暴",
+        "力场压制",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "504": {
+      "name": "米莱狄",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/504.shtml",
+      "ability_names_in_page_order": [
+        "机械仆从",
+        "空中力量",
+        "强制入侵",
+        "浩劫磁场",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "125": {
+      "name": "元歌",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/125.shtml",
+      "ability_names_in_page_order": [
+        "秘术·操控",
+        "秘术·影",
+        "秘术·纸雏鸾",
+        "秘术·十字闪",
+        "秘术·散"
+      ],
+      "ability_page_error": null
+    },
+    "510": {
+      "name": "孙策",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/510.shtml",
+      "ability_names_in_page_order": [
+        "怒潮",
+        "劈风斩浪",
+        "惊涛骇浪",
+        "长帆破浪",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "137": {
+      "name": "司马懿",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/137.shtml",
+      "ability_names_in_page_order": [
+        "静默之语",
+        "幽影之咬",
+        "荒芜之域",
+        "死神降临",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "509": {
+      "name": "盾山",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/509.shtml",
+      "ability_names_in_page_order": [
+        "天地化盾",
+        "一夫当关",
+        "万夫莫开",
+        "不动如山",
+        "困守成规"
+      ],
+      "ability_page_error": null
+    },
+    "508": {
+      "name": "伽罗",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/508.shtml",
+      "ability_names_in_page_order": [
+        "破魔之箭",
+        "渡灵之箭",
+        "静默之箭",
+        "纯净之域",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "312": {
+      "name": "沈梦溪",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/312.shtml",
+      "ability_names_in_page_order": [
+        "暴躁节奏",
+        "猫咪炸弹",
+        "正常操作",
+        "综合爆款",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "507": {
+      "name": "李信",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/507.shtml",
+      "ability_names_in_page_order": [
+        "灰暗利刃",
+        "急速突进",
+        "强力斩击",
+        "力量觉醒·光",
+        "力量觉醒·暗"
+      ],
+      "ability_page_error": null
+    },
+    "513": {
+      "name": "上官婉儿",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/513.shtml",
+      "ability_names_in_page_order": [
+        "笔阵",
+        "篆法·疾势",
+        "飞白·藏锋",
+        "章草·横鳞",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "515": {
+      "name": "嫦娥",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/515.shtml",
+      "ability_names_in_page_order": [
+        "月盈",
+        "月辰",
+        "月璇",
+        "月芒",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "511": {
+      "name": "猪八戒",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/511.shtml",
+      "ability_names_in_page_order": [
+        "毫发无伤",
+        "肉弹蹦床",
+        "倒打一耙",
+        "圈养时刻",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "529": {
+      "name": "盘古",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/529.shtml",
+      "ability_names_in_page_order": [
+        "盘古斧",
+        "狂怒突袭",
+        "压制之握",
+        "开天辟地",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "505": {
+      "name": "瑶",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/505.shtml",
+      "ability_names_in_page_order": [
+        "山鬼·白鹿",
+        "若有人兮",
+        "风飒木萧",
+        "独立兮山之上",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "506": {
+      "name": "云中君",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/506.shtml",
+      "ability_names_in_page_order": [
+        "云间游",
+        "天隙鸣",
+        "若英·华彩",
+        "风雷引",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "522": {
+      "name": "曜",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/522.shtml",
+      "ability_names_in_page_order": [
+        "星辰之赐",
+        "裂空斩",
+        "逐星",
+        "归尘",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "518": {
+      "name": "马超",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/518.shtml",
+      "ability_names_in_page_order": [
+        "魔影突袭",
+        "萧索之刃",
+        "日落孤枪",
+        "万刃归鞘",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "523": {
+      "name": "西施",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/523.shtml",
+      "ability_names_in_page_order": [
+        "少女的把戏",
+        "纱缚之印",
+        "幻纱之灵",
+        "心无旁骛",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "525": {
+      "name": "鲁班大师",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/525.shtml",
+      "ability_names_in_page_order": [
+        "稷下科技",
+        "助推跳跃",
+        "助手驰援",
+        "强力收纳",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "524": {
+      "name": "蒙犽",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/524.shtml",
+      "ability_names_in_page_order": [
+        "炽热浑天",
+        "狂轰火线",
+        "爆裂重炮",
+        "飞弹援袭",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "531": {
+      "name": "镜",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/531.shtml",
+      "ability_names_in_page_order": [
+        "铸镜",
+        "开锋",
+        "裂空",
+        "见影",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "527": {
+      "name": "蒙恬",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/527.shtml",
+      "ability_names_in_page_order": [
+        "玄雍防线",
+        "方阵突刺",
+        "以守为攻",
+        "玄雍众将",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "533": {
+      "name": "阿古朵",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/533.shtml",
+      "ability_names_in_page_order": [
+        "山林奇缘",
+        "野蛮生长",
+        "翻滚吧球球",
+        "峡谷总动员",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "536": {
+      "name": "夏洛特",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/536.shtml",
+      "ability_names_in_page_order": [
+        "七星光芒剑",
+        "迅光三角剑",
+        "前进喷泉",
+        "破空光剑",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "528": {
+      "name": "澜",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/528.shtml",
+      "ability_names_in_page_order": [
+        "狩猎",
+        "破浪",
+        "断空",
+        "处决",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "537": {
+      "name": "司空震",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/537.shtml",
+      "ability_names_in_page_order": [
+        "天雷引",
+        "奔雷疾",
+        "狂雷击",
+        "雷霆万钧",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "155": {
+      "name": "艾琳",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/155.shtml",
+      "ability_names_in_page_order": [
+        "精灵舞步",
+        "叶舞·致意",
+        "旋舞·轻语",
+        "月桂之舞·盛放",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "538": {
+      "name": "云缨",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/538.shtml",
+      "ability_names_in_page_order": [
+        "枪意·掠火",
+        "断月",
+        "追云",
+        "逐星",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "540": {
+      "name": "金蝉",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/540.shtml",
+      "ability_names_in_page_order": [
+        "锦襕宝衣",
+        "紧箍之咒",
+        "九环之杖",
+        "轮回之印",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "542": {
+      "name": "暃",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/542.shtml",
+      "ability_names_in_page_order": [
+        "玉息·星眸",
+        "逐玉·锋回",
+        "踏玉飞檐",
+        "凝玉之印",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "534": {
+      "name": "桑启",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/534.shtml",
+      "ability_names_in_page_order": [
+        "萤火庇护",
+        "桑木为引",
+        "乘风启程",
+        "萤火微光",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "548": {
+      "name": "戈娅",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/548.shtml",
+      "ability_names_in_page_order": [
+        "漂移疾射",
+        "弹射起步",
+        "逆转射击",
+        "黑砂爆弹",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "521": {
+      "name": "海月",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/521.shtml",
+      "ability_names_in_page_order": [
+        "别月",
+        "瞬华",
+        "流光",
+        "幻海映月",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "544": {
+      "name": "赵怀真",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/544.shtml",
+      "ability_names_in_page_order": [
+        "气随心动",
+        "拨云见明",
+        "气定神凝",
+        "阴阳逆转",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "545": {
+      "name": "莱西奥",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/545.shtml",
+      "ability_names_in_page_order": [
+        "不羁“小火鹰”",
+        "限定版强化弹",
+        "传奇英雄登场",
+        "日落海烟花秀",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "564": {
+      "name": "姬小满",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/564.shtml",
+      "ability_names_in_page_order": [
+        "稍微摸鱼一下",
+        "随变一式",
+        "随变二式",
+        "稍微认真一点",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "514": {
+      "name": "亚连",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/514.shtml",
+      "ability_names_in_page_order": [
+        "剑啸",
+        "流星斩",
+        "逐月闪",
+        "落日斩",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "159": {
+      "name": "朵莉亚",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/159.shtml",
+      "ability_names_in_page_order": [
+        "人鱼之赐",
+        "欢歌",
+        "逐浪",
+        "天籁",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "563": {
+      "name": "海诺",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/563.shtml",
+      "ability_names_in_page_order": [
+        "命运洞察",
+        "命刃·追芒/旋击",
+        "命途行游",
+        "命运回溯",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "519": {
+      "name": "敖隐",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/519.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "517": {
+      "name": "大司命",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/517.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "582": {
+      "name": "元流之子(法师)",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/582.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "581": {
+      "name": "元流之子(坦克)",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/581.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "577": {
+      "name": "少司缘",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/577.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "558": {
+      "name": "影",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/558.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "177": {
+      "name": "苍",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/177.shtml",
+      "ability_names_in_page_order": [
+        "追猎",
+        "鹰眼",
+        "百兽陷阱",
+        "可汗狂猎",
+        ""
+      ],
+      "ability_page_error": null
+    },
+    "550": {
+      "name": "空空儿",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/550.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "584": {
+      "name": "元流之子(射手)",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/584.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "151": {
+      "name": "孙权",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/151.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "172": {
+      "name": "蚩奼",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/172.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "585": {
+      "name": "元流之子(辅助)",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/585.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "188": {
+      "name": "大禹",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/188.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "583": {
+      "name": "元流之子(刺客)",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/583.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "547": {
+      "name": "卢雅那",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/547.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    },
+    "138": {
+      "name": "王维",
+      "source": "tencent_official_hero_catalog",
+      "official_page": "https://pvp.qq.com/web201605/herodetail/138.shtml",
+      "ability_names_in_page_order": [],
+      "ability_page_error": "HTTPError"
+    }
+  },
+  "summoners": {
+    "80104": {
+      "name": "惩击",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80108": {
+      "name": "终结",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80110": {
+      "name": "狂暴",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80109": {
+      "name": "疾跑",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80102": {
+      "name": "治疗术",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80105": {
+      "name": "干扰",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80103": {
+      "name": "晕眩",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80107": {
+      "name": "净化",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80121": {
+      "name": "弱化",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80115": {
+      "name": "闪现",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80118": {
+      "name": "传送",
+      "source": "tencent_official_summoner_catalog"
+    },
+    "80119": {
+      "name": "雾行千山",
+      "source": "tencent_official_summoner_catalog"
+    }
+  },
+  "actor_types": {
+    "0": {
+      "enum": "ACTOR_TYPE_HERO",
+      "name": "英雄"
+    },
+    "1": {
+      "enum": "ACTOR_TYPE_MONSTER",
+      "name": "怪物/小兵"
+    },
+    "2": {
+      "enum": "ACTOR_TYPE_ORGAN",
+      "name": "机关/建筑"
+    },
+    "3": {
+      "enum": "ACTOR_TYPE_EYE",
+      "name": "视野单位"
+    },
+    "4": {
+      "enum": "ACTOR_TYPE_CALL",
+      "name": "召唤物"
+    },
+    "5": {
+      "enum": "ACTOR_TYPE_BULLET",
+      "name": "投射物"
+    },
+    "6": {
+      "enum": "ACTOR_TYPE_BLOCK",
+      "name": "阻挡物"
+    },
+    "7": {
+      "enum": "ACTOR_TYPE_INTERACTITEM",
+      "name": "交互物"
+    },
+    "8": {
+      "enum": "ACTOR_TYPE_SHENFU",
+      "name": "神符"
+    },
+    "9": {
+      "enum": "ACTOR_TYPE_VEHICLE",
+      "name": "载具"
+    },
+    "10": {
+      "enum": "ACTOR_TYPE_PET",
+      "name": "宠物"
+    },
+    "11": {
+      "enum": "ACTOR_TYPE_ENV_ENTITY",
+      "name": "环境实体"
+    }
+  },
+  "cooldown_slots": [
+    {
+      "role": "skill_1",
+      "name": "一技能",
+      "core_slot": 1
+    },
+    {
+      "role": "skill_2",
+      "name": "二技能",
+      "core_slot": 2
+    },
+    {
+      "role": "skill_3",
+      "name": "三技能",
+      "core_slot": 3
+    },
+    {
+      "role": "extra_skill_3",
+      "name": "扩展技能槽",
+      "core_slot": 4
+    },
+    {
+      "role": "summoner",
+      "name": "召唤师技能",
+      "core_slot": 6
+    }
+  ],
+  "training_actor_ids": {
+    "620": {
+      "name": "训练单位620",
+      "specific_subtype_confirmed": false
+    },
+    "621": {
+      "name": "训练单位621",
+      "specific_subtype_confirmed": false
+    }
+  },
+  "rules": {
+    "do_not_infer_skill_castable_from_zero_cd": true,
+    "do_not_infer_visibility_from_projection": true,
+    "public_ability_names_are_reference_not_runtime_skill_config_id_tables": true
+  },
+  "observed_units": {
+    "21": {
+      "config_id": 21,
+      "core_config_id": 21,
+      "actor_type": 2,
+      "display_name": "蓝方出生点生命泉水",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Spring/Spring_Actorinfo",
+      "subtypes": [
+        12,
+        0,
+        0
+      ]
+    },
+    "35": {
+      "config_id": 35,
+      "core_config_id": 35,
+      "actor_type": 2,
+      "display_name": "红方出生点生命泉水",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Spring/Spring_Actorinfo",
+      "subtypes": [
+        12,
+        0,
+        0
+      ]
+    },
+    "44": {
+      "config_id": 44,
+      "core_config_id": 44,
+      "actor_type": 2,
+      "display_name": "鲁班锁-泉水塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_LuBanSuo_Actorinfo",
+      "subtypes": [
+        13,
+        0,
+        0
+      ]
+    },
+    "46": {
+      "config_id": 46,
+      "core_config_id": 46,
+      "actor_type": 2,
+      "display_name": "魔道雕像-泉水塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_MoDao_Actorinfo",
+      "subtypes": [
+        13,
+        0,
+        0
+      ]
+    },
+    "92": {
+      "config_id": 92,
+      "core_config_id": 92,
+      "actor_type": 2,
+      "display_name": "蓝方基地",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Crystal/Crystal_newstyle_Blue_Actorinfo",
+      "subtypes": [
+        2,
+        0,
+        0
+      ]
+    },
+    "95": {
+      "config_id": 95,
+      "core_config_id": 95,
+      "actor_type": 2,
+      "display_name": "红方基地",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Crystal/Crystal_newstyle_Red_Actorinfo",
+      "subtypes": [
+        2,
+        0,
+        0
+      ]
+    },
+    "150": {
+      "config_id": 150,
+      "core_config_id": 150,
+      "actor_type": 0,
+      "display_name": "韩信",
+      "asset_path": "Prefab_Characters/Prefab_Hero/150_HanXin/150_HanXin_actorinfo",
+      "subtypes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "537": {
+      "config_id": 537,
+      "core_config_id": 537,
+      "actor_type": 0,
+      "display_name": "司空震",
+      "asset_path": "Prefab_Characters/Prefab_Hero/537_DaSiKong/537_DaSiKong_actorinfo",
+      "subtypes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "620": {
+      "config_id": 620,
+      "core_config_id": 620,
+      "actor_type": 0,
+      "display_name": "木偶韩信",
+      "asset_path": "Prefab_Characters/Prefab_Hero/620_HanXin/620_HanXin_Actorinfo",
+      "subtypes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "621": {
+      "config_id": 621,
+      "core_config_id": 621,
+      "actor_type": 0,
+      "display_name": "木偶庄周",
+      "asset_path": "Prefab_Characters/Prefab_Hero/621_ZhuangZhou/621_ZhuangZhou_Actorinfo",
+      "subtypes": [
+        0,
+        0,
+        0
+      ]
+    },
+    "1690": {
+      "config_id": 1690,
+      "core_config_id": 1690,
+      "actor_type": 2,
+      "display_name": "蓝方先锋塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Blue_Actorinfo",
+      "subtypes": [
+        1,
+        0,
+        0
+      ]
+    },
+    "1691": {
+      "config_id": 1691,
+      "core_config_id": 1691,
+      "actor_type": 2,
+      "display_name": "蓝方中塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Blue_Actorinfo",
+      "subtypes": [
+        1,
+        0,
+        0
+      ]
+    },
+    "1693": {
+      "config_id": 1693,
+      "core_config_id": 1693,
+      "actor_type": 2,
+      "display_name": "红方先锋塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Red_Actorinfo",
+      "subtypes": [
+        1,
+        0,
+        0
+      ]
+    },
+    "1694": {
+      "config_id": 1694,
+      "core_config_id": 1694,
+      "actor_type": 2,
+      "display_name": "红方中塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Red_Actorinfo",
+      "subtypes": [
+        1,
+        0,
+        0
+      ]
+    },
+    "1696": {
+      "config_id": 1696,
+      "core_config_id": 1696,
+      "actor_type": 2,
+      "display_name": "蓝方上路高地塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Blue_Actorinfo",
+      "subtypes": [
+        4,
+        0,
+        0
+      ]
+    },
+    "1697": {
+      "config_id": 1697,
+      "core_config_id": 1697,
+      "actor_type": 2,
+      "display_name": "蓝方中路高地塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Blue_Actorinfo",
+      "subtypes": [
+        4,
+        0,
+        0
+      ]
+    },
+    "1698": {
+      "config_id": 1698,
+      "core_config_id": 1698,
+      "actor_type": 2,
+      "display_name": "蓝方下路高地塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Blue_Actorinfo",
+      "subtypes": [
+        4,
+        0,
+        0
+      ]
+    },
+    "1699": {
+      "config_id": 1699,
+      "core_config_id": 1699,
+      "actor_type": 2,
+      "display_name": "红方上路高地塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Red_Actorinfo",
+      "subtypes": [
+        4,
+        0,
+        0
+      ]
+    },
+    "6100": {
+      "config_id": 6100,
+      "core_config_id": 6100,
+      "actor_type": 1,
+      "display_name": "蓝方战士",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Bingxianwarrior02/Mst_Bingxianwarrior02_actorinfo",
+      "subtypes": [
+        1,
+        1,
+        0
+      ]
+    },
+    "6103": {
+      "config_id": 6103,
+      "core_config_id": 6103,
+      "actor_type": 1,
+      "display_name": "红方战士",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Bingxianwarrior01/Mst_Bingxianwarrior01_actorinfo",
+      "subtypes": [
+        1,
+        1,
+        0
+      ]
+    },
+    "16100": {
+      "config_id": 16100,
+      "core_config_id": 16100,
+      "actor_type": 2,
+      "display_name": "红方中路高地塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Red_Actorinfo",
+      "subtypes": [
+        4,
+        0,
+        0
+      ]
+    },
+    "16101": {
+      "config_id": 16101,
+      "core_config_id": 16101,
+      "actor_type": 2,
+      "display_name": "红方下路高地塔",
+      "asset_path": "Prefab_Characters/Prefab_Organ/Tower/Tower_newstyle_Red_Actorinfo",
+      "subtypes": [
+        4,
+        0,
+        0
+      ]
+    },
+    "16411": {
+      "config_id": 16411,
+      "core_config_id": 16411,
+      "actor_type": 1,
+      "display_name": "对抗路河道之灵",
+      "asset_path": "GamePlay/5V5map/DaJingLing/Rivercupbignew_Actorinfo",
+      "subtypes": [
+        2,
+        39,
+        0
+      ]
+    },
+    "60016": {
+      "config_id": 60016,
+      "core_config_id": 60016,
+      "actor_type": 1,
+      "display_name": "蓝方法师",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Bingxianwizard02/Mst_Bingxianwizard02_actorinfo",
+      "subtypes": [
+        1,
+        2,
+        0
+      ]
+    },
+    "60021": {
+      "config_id": 60021,
+      "core_config_id": 60021,
+      "actor_type": 1,
+      "display_name": "蓝方弩车",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Truck3/Mst_Truck3_actorinfo",
+      "subtypes": [
+        1,
+        3,
+        0
+      ]
+    },
+    "60046": {
+      "config_id": 60046,
+      "core_config_id": 60046,
+      "actor_type": 1,
+      "display_name": "红方法师",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Bingxianwizard01/Mst_Bingxianwizard01_actorinfo",
+      "subtypes": [
+        1,
+        2,
+        0
+      ]
+    },
+    "60051": {
+      "config_id": 60051,
+      "core_config_id": 60051,
+      "actor_type": 1,
+      "display_name": "红方弩车",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Truck4/Mst_Truck4_actorinfo",
+      "subtypes": [
+        1,
+        3,
+        0
+      ]
+    },
+    "164101": {
+      "config_id": 164101,
+      "core_config_id": 164101,
+      "actor_type": 1,
+      "display_name": "发育路河道之灵(独立墙体外飞鸟)",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_BlueBird/PVP_YeGuai_5P1_Actorinfo",
+      "subtypes": [
+        2,
+        33,
+        0
+      ]
+    },
+    "166012": {
+      "config_id": 166012,
+      "core_config_id": 166012,
+      "actor_type": 1,
+      "display_name": "暴君",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_Darkoppressor_Oppressor/PVP_baojun_Actorinfo",
+      "subtypes": [
+        2,
+        9,
+        0
+      ]
+    },
+    "166018": {
+      "config_id": 166018,
+      "core_config_id": 166018,
+      "actor_type": 1,
+      "display_name": "主宰",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_Youth/Youth_Actorinfo",
+      "subtypes": [
+        2,
+        26,
+        0
+      ]
+    },
+    "266008": {
+      "config_id": 266008,
+      "core_config_id": 266008,
+      "actor_type": 1,
+      "display_name": "雄猎豹",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_JaguarNew/PVP_YeGuai_Actorinfo_5P",
+      "subtypes": [
+        2,
+        4,
+        0
+      ]
+    },
+    "266010": {
+      "config_id": 266010,
+      "core_config_id": 266010,
+      "actor_type": 1,
+      "display_name": "蔚蓝石像",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_BlueBaba/PVP_YeGuai_Actorinfo",
+      "subtypes": [
+        2,
+        10,
+        0
+      ]
+    },
+    "266011": {
+      "config_id": 266011,
+      "core_config_id": 266011,
+      "actor_type": 1,
+      "display_name": "腥红石像",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_RedBaba/PVP_YeGuai_Actorinfo",
+      "subtypes": [
+        2,
+        11,
+        0
+      ]
+    },
+    "266023": {
+      "config_id": 266023,
+      "core_config_id": 266023,
+      "actor_type": 1,
+      "display_name": "蜥蜴（站在石墩上）",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_ Lizard/PVP_YeGuai_Actorinfo_5P_Stop",
+      "subtypes": [
+        2,
+        42,
+        0
+      ]
+    },
+    "266050": {
+      "config_id": 266050,
+      "core_config_id": 266050,
+      "actor_type": 1,
+      "display_name": "赤甲",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_ShaTa_Big/PVP_ShaTa_Big_Actorinfo_5P",
+      "subtypes": [
+        2,
+        36,
+        0
+      ]
+    },
+    "266051": {
+      "config_id": 266051,
+      "core_config_id": 266051,
+      "actor_type": 1,
+      "display_name": "赤甲",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_ShaTa_Big/PVP_ShaTa_Big_Actorinfo_5P_red",
+      "subtypes": [
+        2,
+        36,
+        0
+      ]
+    },
+    "266052": {
+      "config_id": 266052,
+      "core_config_id": 266052,
+      "actor_type": 1,
+      "display_name": "山豪",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_YeZhu_Big/PVP_YeZhu_Big_Actorinfo_5P",
+      "subtypes": [
+        2,
+        6,
+        0
+      ]
+    },
+    "266053": {
+      "config_id": 266053,
+      "core_config_id": 266053,
+      "actor_type": 1,
+      "display_name": "山豪",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_YeZhu_Big/PVP_YeZhu_Big_Actorinfo_5P",
+      "subtypes": [
+        2,
+        6,
+        0
+      ]
+    },
+    "266054": {
+      "config_id": 266054,
+      "core_config_id": 266054,
+      "actor_type": 1,
+      "display_name": "烈稚",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_LuXingNiao/PVP_LuXingNiao_Actorinfo_5P",
+      "subtypes": [
+        2,
+        5,
+        0
+      ]
+    },
+    "266060": {
+      "config_id": 266060,
+      "core_config_id": 266060,
+      "actor_type": 1,
+      "display_name": "山猕",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_Monkey/PVP_YeGuai_Actorinfo",
+      "subtypes": [
+        2,
+        6,
+        0
+      ]
+    },
+    "266061": {
+      "config_id": 266061,
+      "core_config_id": 266061,
+      "actor_type": 1,
+      "display_name": "山猕",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_Monkey/PVP_YeGuai_Actorinfo",
+      "subtypes": [
+        2,
+        6,
+        0
+      ]
+    },
+    "1660000": {
+      "config_id": 1660000,
+      "core_config_id": 1660000,
+      "actor_type": 1,
+      "display_name": "蓝方战士",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Bingxianwarrior02/Mst_BxWarrior_5%_Blue_Mid_actorinfo",
+      "subtypes": [
+        1,
+        1,
+        0
+      ]
+    },
+    "1660012": {
+      "config_id": 1660012,
+      "core_config_id": 1660012,
+      "actor_type": 1,
+      "display_name": "蓝方法师",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Bingxianwizard02/Mst_BxWizard_5%_Blue_Mid_actorinfo",
+      "subtypes": [
+        1,
+        2,
+        0
+      ]
+    },
+    "1660030": {
+      "config_id": 1660030,
+      "core_config_id": 1660030,
+      "actor_type": 1,
+      "display_name": "红方战士",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Bingxianwarrior01/Mst_BxWarrior_5%_Red_Mid_actorinfo",
+      "subtypes": [
+        1,
+        1,
+        0
+      ]
+    },
+    "1660041": {
+      "config_id": 1660041,
+      "core_config_id": 1660041,
+      "actor_type": 1,
+      "display_name": "红方法师",
+      "asset_path": "Prefab_Characters/Prefab_Soldier/Mst_Bingxianwizard01/Mst_BxWizard_5%_Red_Mid_actorinfo",
+      "subtypes": [
+        1,
+        2,
+        0
+      ]
+    },
+    "2660081": {
+      "config_id": 2660081,
+      "actor_type": 1,
+      "display_name": "雌猎豹",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_JaguarWhite/PVP_YeGuai_Actorinfo_5P",
+      "subtypes": [
+        2,
+        4,
+        0
+      ]
+    },
+    "2660142": {
+      "config_id": 2660142,
+      "core_config_id": 2660142,
+      "actor_type": 1,
+      "display_name": "蜥蜴（站在石墩上）",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_ Lizard/PVP_YeGuai_Actorinfo_5P_Stop",
+      "subtypes": [
+        2,
+        42,
+        0
+      ]
+    },
+    "2660521": {
+      "config_id": 2660521,
+      "actor_type": 1,
+      "display_name": "小山豪",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_YeZhu_Small/PVP_YeZhu_Small_Actorinfo_5P",
+      "subtypes": [
+        2,
+        6,
+        0
+      ]
+    },
+    "2660531": {
+      "config_id": 2660531,
+      "actor_type": 1,
+      "display_name": "小山豪",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_YeZhu_Small/PVP_YeZhu_Small_Actorinfo_5P",
+      "subtypes": [
+        2,
+        6,
+        0
+      ]
+    },
+    "2660541": {
+      "config_id": 2660541,
+      "core_config_id": 2660541,
+      "actor_type": 1,
+      "display_name": "烈稚",
+      "asset_path": "Prefab_Characters/Prefab_Monster/PVPMonster_LuXingNiao/PVP_LuXingNiao_Actorinfo_5P",
+      "subtypes": [
+        2,
+        5,
+        0
+      ]
+    }
+  },
+  "organ_types": {
+    "1": {
+      "enum": "RES_ORGAN_TYPE_DEFENSE",
+      "name": "防御塔",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "2": {
+      "enum": "RES_ORGAN_TYPE_BASE",
+      "name": "基地水晶",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "3": {
+      "enum": "RES_ORGAN_TYPE_BARRACKS",
+      "name": "兵营",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "4": {
+      "enum": "RES_ORGAN_TYPE_HighTower",
+      "name": "高地塔",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "9": {
+      "enum": "RES_ORGAN_TYPE_IncomeOrgan",
+      "name": "收益机关",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "10": {
+      "enum": "RES_ORGAN_TYPE_PortalOrgan",
+      "name": "传送机关",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "11": {
+      "enum": "RES_ORGAN_TYPE_TRIGGER",
+      "name": "触发机关",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "12": {
+      "enum": "RES_ORGAN_TYPE_SPRING",
+      "name": "生命泉水",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "13": {
+      "enum": "RES_ORGAN_TYPE_SPRINGTOWER",
+      "name": "泉水塔",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "14": {
+      "enum": "RES_ORGAN_TYPE_OCCUPYTOWER",
+      "name": "占领塔",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "15": {
+      "enum": "RES_ORGAN_TYPE_PORTALDEST",
+      "name": "传送终点",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "16": {
+      "enum": "RES_ORGAN_TYPE_CALLORGAN",
+      "name": "召唤机关",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    },
+    "17": {
+      "enum": "RES_ORGAN_TYPE_VISIONORGAN",
+      "name": "视野机关",
+      "source": "active ResData.RES_ORGAN_TYPE and runtime actorSubType"
+    }
+  },
+  "monster_types": {
+    "1": {
+      "enum": "RES_MONSTER_TYPE_SOLDIERLINE",
+      "name": "兵线单位",
+      "source": "active ResData.RES_MONSTER_TYPE and runtime actorSubType"
+    },
+    "2": {
+      "enum": "RES_MONSTER_TYPE_JUNGLE",
+      "name": "野怪",
+      "source": "active ResData.RES_MONSTER_TYPE and runtime actorSubType"
+    },
+    "3": {
+      "enum": "RES_MONSTER_TYPE_PVE_JUNGLE",
+      "name": "PVE野怪",
+      "source": "active ResData.RES_MONSTER_TYPE and runtime actorSubType"
+    },
+    "4": {
+      "enum": "RES_MONSTER_TYPE_GLOBAL",
+      "name": "全局怪物",
+      "source": "active ResData.RES_MONSTER_TYPE and runtime actorSubType"
+    },
+    "5": {
+      "enum": "RES_MONSTER_TYPE_PLANT",
+      "name": "植物",
+      "source": "active ResData.RES_MONSTER_TYPE and runtime actorSubType"
+    },
+    "6": {
+      "enum": "RES_MONSTER_TYPE_SPECIAL_1",
+      "name": "特殊怪物1",
+      "source": "active ResData.RES_MONSTER_TYPE and runtime actorSubType"
+    },
+    "7": {
+      "enum": "RES_MONSTER_TYPE_SPECIAL_2",
+      "name": "特殊怪物2",
+      "source": "active ResData.RES_MONSTER_TYPE and runtime actorSubType"
+    }
+  },
+  "known_buffs": {
+    "902100": {
+      "name": "红 Buff",
+      "source": "active metadata CWatchFormLogic.RedBuffID",
+      "default_bytes": "c01b87a8c01b87e4"
+    },
+    "902130": {
+      "name": "蓝 Buff",
+      "source": "active metadata CWatchFormLogic.BlueBuffID",
+      "default_bytes": "c01b87e4c0a0956c"
+    },
+    "5262006": {
+      "name": "黄 Buff",
+      "source": "active metadata CWatchFormLogic.YellowBuffID",
+      "default_bytes": "c0a0956cf0e869ba"
+    },
+    "206903": {
+      "name": "暴君增益",
+      "source": "active metadata CWatchFormLogic.BaojunBuffID",
+      "default_bytes": "c006506ec0065082"
+    },
+    "206913": {
+      "name": "暴君增益2",
+      "source": "active metadata CWatchFormLogic.BaojunBuffID2",
+      "default_bytes": "c0065082c012509a"
+    },
+    "600141": {
+      "name": "龙王增益",
+      "source": "active metadata CWatchFormLogic.LongwangBuffId",
+      "default_bytes": "c012509ac01bdfb4"
+    },
+    "913370": {
+      "name": "复活增益",
+      "source": "active metadata CWatchFormLogic.FuHuoBuffId",
+      "default_bytes": "c01bdfb4c01bcaec"
+    },
+    "910710": {
+      "name": "山鹰花增益",
+      "source": "active metadata CWatchFormLogic.ShanyinghuaBuffID",
+      "default_bytes": "c01bcaec0000403f"
+    },
+    "902126": {
+      "name": "先锋号令增益",
+      "source": "active metadata CWatchFormLogic.XianFengHaoLingBuffID",
+      "default_bytes": "c01b87dc00020406"
+    },
+    "801100": {
+      "name": "狂暴",
+      "source": "live training action + source skill80110 + 7000ms buff",
+      "evidence_sha256": "c2f1f78a3e5e3d7d7b6604ae2d4521d1199c964cc527f49b010383bee2b6bc38"
+    }
+  },
+  "buff_effect_types": {
+    "0": {
+      "enum": "SKILL_COMBINE_TYPE_POSITIVE",
+      "name": "增益",
+      "source": "active metadata ResSkillCombineEffectType"
+    },
+    "1": {
+      "enum": "SKILL_COMBINE_TYPE_NEGATIVE",
+      "name": "减益",
+      "source": "active metadata ResSkillCombineEffectType"
+    },
+    "2": {
+      "enum": "SKILL_COMBINE_TYPE_CONTROL",
+      "name": "控制",
+      "source": "active metadata ResSkillCombineEffectType"
+    },
+    "3": {
+      "enum": "SKILL_COMBINE_TYPE_PERSIST",
+      "name": "持续效果",
+      "source": "active metadata ResSkillCombineEffectType"
+    }
+  },
+  "buff_effect_subtypes": {
+    "0": {
+      "enum": "SKILL_COMBINE_SUBTYPE_NONE",
+      "name": "无子类型",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "1": {
+      "enum": "SKILL_COMBINE_SUBTYPE_PROTECT_PHYSHURT",
+      "name": "SKILL_COMBINE_SUBTYPE_PROTECT_PHYSHURT",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "2": {
+      "enum": "SKILL_COMBINE_SUBTYPE_PROTECT_MAGICHURT",
+      "name": "SKILL_COMBINE_SUBTYPE_PROTECT_MAGICHURT",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "3": {
+      "enum": "SKILL_COMBINE_SUBTYPE_PROTECT_ALL",
+      "name": "SKILL_COMBINE_SUBTYPE_PROTECT_ALL",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "4": {
+      "enum": "SKILL_COMBINE_SUBTYPE_NOPHYSHURT",
+      "name": "SKILL_COMBINE_SUBTYPE_NOPHYSHURT",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "5": {
+      "enum": "SKILL_COMBINE_SUBTYPE_NOMAGICHURT",
+      "name": "SKILL_COMBINE_SUBTYPE_NOMAGICHURT",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "6": {
+      "enum": "SKILL_COMBINE_SUBTYPE_NOHURT",
+      "name": "SKILL_COMBINE_SUBTYPE_NOHURT",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "7": {
+      "enum": "SKILL_COMBINE_SUBTYPE_EXTRAEFFECT",
+      "name": "SKILL_COMBINE_SUBTYPE_EXTRAEFFECT",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "8": {
+      "enum": "SKILL_COMBINE_SUBTYPE_CONDITION",
+      "name": "SKILL_COMBINE_SUBTYPE_CONDITION",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "9": {
+      "enum": "SKILL_COMBINE_SUBTYPE_BOUNCEHURT",
+      "name": "SKILL_COMBINE_SUBTYPE_BOUNCEHURT",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "10": {
+      "enum": "SKILL_COMBINE_SUBTYPE_STUN",
+      "name": "眩晕",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "11": {
+      "enum": "SKILL_COMBINE_SUBTYPE_PROTECT_ALL_INCLUDE_REALHURT",
+      "name": "SKILL_COMBINE_SUBTYPE_PROTECT_ALL_INCLUDE_REALHURT",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "12": {
+      "enum": "SKILL_COMBINE_SUBTYPE_ADDNEWSKILL",
+      "name": "SKILL_COMBINE_SUBTYPE_ADDNEWSKILL",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "13": {
+      "enum": "SKILL_COMBINE_SUBTYPE_SANDSTORMHURT",
+      "name": "SKILL_COMBINE_SUBTYPE_SANDSTORMHURT",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "14": {
+      "enum": "SKILL_COMBINE_SUBTYPE_MEDICINE",
+      "name": "SKILL_COMBINE_SUBTYPE_MEDICINE",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "15": {
+      "enum": "SKILL_COMBINE_SUBTYPE_DEMOVESPEED",
+      "name": "减速",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "16": {
+      "enum": "SKILL_COMBINE_SUBTYPE_NOTDEALTENACITY",
+      "name": "SKILL_COMBINE_SUBTYPE_NOTDEALTENACITY",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "17": {
+      "enum": "SKILL_COMBINE_SUBTYPE_EXTRACOIN_TEAM",
+      "name": "SKILL_COMBINE_SUBTYPE_EXTRACOIN_TEAM",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "18": {
+      "enum": "SKILL_COMBINE_SUBTYPE_JUNGLE_EQUIP",
+      "name": "SKILL_COMBINE_SUBTYPE_JUNGLE_EQUIP",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    },
+    "19": {
+      "enum": "SKILL_COMBINE_SUBTYPE_FLOATING",
+      "name": "击飞",
+      "source": "active metadata ResSkillCombineEffectSubType"
+    }
+  },
+  "buff_control_types": {
+    "0": {
+      "enum": "SKILL_COMBINE_CONTROLTYPE_NONE",
+      "name": "无控制分类",
+      "source": "active metadata ResSkillCombineControlEffectType"
+    },
+    "1": {
+      "enum": "SKILL_COMBINE_CONTROLTYPE_HARD",
+      "name": "硬控制",
+      "source": "active metadata ResSkillCombineControlEffectType"
+    },
+    "2": {
+      "enum": "SKILL_COMBINE_CONTROLTYPE_SOFT",
+      "name": "软控制",
+      "source": "active metadata ResSkillCombineControlEffectType"
+    },
+    "3": {
+      "enum": "SKILL_COMBINE_CONTROLTYPE_ONLY_SHOW_UI",
+      "name": "仅UI显示",
+      "source": "active metadata ResSkillCombineControlEffectType"
+    }
+  }
+}

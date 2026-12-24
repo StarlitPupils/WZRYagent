@@ -1,0 +1,16 @@
+{
+  "source_directory": "runs/emulator-hang-diagnosis-20261020",
+  "visual_review": "Both saved images display Chinese defeat and English DEFEAT; reviewed 2026-10-20",
+  "variants": [
+    {
+      "path": "data/bot-ui/defeat-reference-roam-20261020-1600x900.png",
+      "sha256": "5ff59e19107b3f22c442200a4e31ba5b47a44593914791b385793b56f2218757"
+    },
+    {
+      "path": "data/bot-ui/defeat-reference-jungle-20261020-1600x900.png",
+      "sha256": "281ef971ee832136b608accf12485cd78fef06f98e1773e4e73cb401875d6b79"
+    }
+  ],
+  "threshold_changed": false,
+  "victory_detection_supported": false
+}

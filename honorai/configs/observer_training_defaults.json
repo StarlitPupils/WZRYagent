@@ -1,0 +1,7 @@
+{
+  "architecture": "interaction-large",
+  "precision": "bf16",
+  "batch_size": 128,
+  "validation_patience": 3,
+  "replay_history_from_seed": true
+}

@@ -1,0 +1,448 @@
+{
+  "schema": "native-five-role-ctde-gru-v1",
+  "algorithm": "offline_team_advantage_weighted_behavior_cloning_with_centralized_critic",
+  "warm_start": {
+    "checkpoint": "honorai/runs/five-offline-continuation-20261020/cooperative-candidate-curated/candidate.pt",
+    "sha256": "4d060cfb0da1d0cb2f27ea3f610027cf95523edf984b52aa7f9a2b7fd44b7db8",
+    "optimizer_restored": false
+  },
+  "gradient_updates": 77,
+  "optimizer_restored": false,
+  "hardware": {
+    "device": "cuda:0",
+    "torch": "2.12.0+cu130",
+    "cuda_runtime": "13.0",
+    "gpu_name": "NVIDIA GeForce RTX 4070 SUPER",
+    "peak_allocated_bytes": 119589888,
+    "peak_reserved_bytes": 140509184,
+    "memory_fraction_limit": 0.5
+  },
+  "parameters": 140112,
+  "samples": {
+    "train": 5199,
+    "validation": 1657,
+    "test": 1779
+  },
+  "split": {
+    "groups": [
+      {
+        "source_run": "honorai/runs/bot-four-account-20261020",
+        "episode": 2,
+        "train_end_ms": 53968.0,
+        "validation_start_ms": 55968.0,
+        "validation_end_ms": 72382.0,
+        "test_start_ms": 74382.0
+      },
+      {
+        "source_run": "honorai/runs/bot-five-cooperative-release-20261020",
+        "episode": 1,
+        "train_end_ms": 351654.39999999997,
+        "validation_start_ms": 353654.39999999997,
+        "validation_end_ms": 469517.2,
+        "test_start_ms": 471517.2
+      }
+    ],
+    "purge_ms": 2000,
+    "independent_match_evaluation": false,
+    "cross_client_frames_joined": false
+  },
+  "before": {
+    "train": {
+      "action_nll": 0.4673442908040095,
+      "direction_nll": 2.629528103578608,
+      "macro_nll": 0.38281710450513373,
+      "team_value_huber": 0.22843017981493902,
+      "action_accuracy": 0.8472830344652534,
+      "time_rows": 5199,
+      "known_actions_by_role": [
+        690,
+        801,
+        884,
+        711,
+        797
+      ],
+      "known_action_counts": [
+        0,
+        3157,
+        444,
+        108,
+        110,
+        41,
+        14,
+        1,
+        8
+      ]
+    },
+    "validation": {
+      "action_nll": 0.667743526637282,
+      "direction_nll": 2.592107723549144,
+      "macro_nll": 1.1478002703258756,
+      "team_value_huber": 0.6902449300718383,
+      "action_accuracy": 0.7842465763630933,
+      "time_rows": 1657,
+      "known_actions_by_role": [
+        144,
+        197,
+        190,
+        206,
+        139
+      ],
+      "known_action_counts": [
+        0,
+        658,
+        121,
+        39,
+        34,
+        13,
+        8,
+        1,
+        2
+      ]
+    },
+    "test": {
+      "action_nll": 0.7693148156265159,
+      "direction_nll": 2.6065433613888853,
+      "macro_nll": 0.6891866381303438,
+      "team_value_huber": 3.2819843805526467,
+      "action_accuracy": 0.7506493498752643,
+      "time_rows": 1779,
+      "known_actions_by_role": [
+        85,
+        195,
+        148,
+        159,
+        183
+      ],
+      "known_action_counts": [
+        0,
+        555,
+        108,
+        34,
+        41,
+        21,
+        9,
+        0,
+        2
+      ]
+    }
+  },
+  "after": {
+    "train": {
+      "action_nll": 0.45526975915968004,
+      "direction_nll": 2.622342855521762,
+      "macro_nll": 0.33735823237525364,
+      "team_value_huber": 0.13527420664732445,
+      "action_accuracy": 0.8550090280323338,
+      "time_rows": 5199,
+      "known_actions_by_role": [
+        690,
+        801,
+        884,
+        711,
+        797
+      ],
+      "known_action_counts": [
+        0,
+        3157,
+        444,
+        108,
+        110,
+        41,
+        14,
+        1,
+        8
+      ]
+    },
+    "validation": {
+      "action_nll": 0.657623983715495,
+      "direction_nll": 2.5942222854649044,
+      "macro_nll": 1.0966066936192485,
+      "team_value_huber": 0.4522248297237314,
+      "action_accuracy": 0.7819634621546149,
+      "time_rows": 1657,
+      "known_actions_by_role": [
+        144,
+        197,
+        190,
+        206,
+        139
+      ],
+      "known_action_counts": [
+        0,
+        658,
+        121,
+        39,
+        34,
+        13,
+        8,
+        1,
+        2
+      ]
+    },
+    "test": {
+      "action_nll": 0.749174437197772,
+      "direction_nll": 2.6089615396551182,
+      "macro_nll": 0.6546930278871056,
+      "team_value_huber": 2.9448444493504438,
+      "action_accuracy": 0.7545454420052565,
+      "time_rows": 1779,
+      "known_actions_by_role": [
+        85,
+        195,
+        148,
+        159,
+        183
+      ],
+      "known_action_counts": [
+        0,
+        555,
+        108,
+        34,
+        41,
+        21,
+        9,
+        0,
+        2
+      ]
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.0930707888169722,
+      "validation": {
+        "action_nll": 0.6605895431754796,
+        "direction_nll": 2.598675401015122,
+        "macro_nll": 1.105264058140661,
+        "team_value_huber": 0.5833785860255747,
+        "action_accuracy": 0.7842465763630933,
+        "time_rows": 1657,
+        "known_actions_by_role": [
+          144,
+          197,
+          190,
+          206,
+          139
+        ],
+        "known_action_counts": [
+          0,
+          658,
+          121,
+          39,
+          34,
+          13,
+          8,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 1.078378980809992,
+      "validation": {
+        "action_nll": 0.657623983715495,
+        "direction_nll": 2.5942222854649044,
+        "macro_nll": 1.0966066936192485,
+        "team_value_huber": 0.4522248297237314,
+        "action_accuracy": 0.7819634621546149,
+        "time_rows": 1657,
+        "known_actions_by_role": [
+          144,
+          197,
+          190,
+          206,
+          139
+        ],
+        "known_action_counts": [
+          0,
+          658,
+          121,
+          39,
+          34,
+          13,
+          8,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 1.0646079724485225,
+      "validation": {
+        "action_nll": 0.6669129710219223,
+        "direction_nll": 2.5910389579175814,
+        "macro_nll": 1.0878396536228974,
+        "team_value_huber": 0.4686539228162495,
+        "action_accuracy": 0.7636986185018331,
+        "time_rows": 1657,
+        "known_actions_by_role": [
+          144,
+          197,
+          190,
+          206,
+          139
+        ],
+        "known_action_counts": [
+          0,
+          658,
+          121,
+          39,
+          34,
+          13,
+          8,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "epoch": 4,
+      "loss": 1.0808950066566467,
+      "validation": {
+        "action_nll": 0.6736565022027656,
+        "direction_nll": 2.5902922878149433,
+        "macro_nll": 1.065069827041185,
+        "team_value_huber": 0.4480051989400142,
+        "action_accuracy": 0.7579908815965261,
+        "time_rows": 1657,
+        "known_actions_by_role": [
+          144,
+          197,
+          190,
+          206,
+          139
+        ],
+        "known_action_counts": [
+          0,
+          658,
+          121,
+          39,
+          34,
+          13,
+          8,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "epoch": 5,
+      "loss": 1.0670742717656223,
+      "validation": {
+        "action_nll": 0.6446681406399976,
+        "direction_nll": 2.5844361075514355,
+        "macro_nll": 1.0979451540577618,
+        "team_value_huber": 0.49802232671846053,
+        "action_accuracy": 0.7922374283614224,
+        "time_rows": 1657,
+        "known_actions_by_role": [
+          144,
+          197,
+          190,
+          206,
+          139
+        ],
+        "known_action_counts": [
+          0,
+          658,
+          121,
+          39,
+          34,
+          13,
+          8,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "epoch": 6,
+      "loss": 1.0634374835274436,
+      "validation": {
+        "action_nll": 0.6393420184583969,
+        "direction_nll": 2.5870063674486152,
+        "macro_nll": 1.0702138278870224,
+        "team_value_huber": 0.5073677769529942,
+        "action_accuracy": 0.7956620941287307,
+        "time_rows": 1657,
+        "known_actions_by_role": [
+          144,
+          197,
+          190,
+          206,
+          139
+        ],
+        "known_action_counts": [
+          0,
+          658,
+          121,
+          39,
+          34,
+          13,
+          8,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "epoch": 7,
+      "loss": 1.0529675646261736,
+      "validation": {
+        "action_nll": 0.6449525772368527,
+        "direction_nll": 2.591712025885886,
+        "macro_nll": 1.0445552346334293,
+        "team_value_huber": 0.47850817399449064,
+        "action_accuracy": 0.7785388197936968,
+        "time_rows": 1657,
+        "known_actions_by_role": [
+          144,
+          197,
+          190,
+          206,
+          139
+        ],
+        "known_action_counts": [
+          0,
+          658,
+          121,
+          39,
+          34,
+          13,
+          8,
+          1,
+          2
+        ]
+      }
+    }
+  ],
+  "best_epoch": 2,
+  "parameters_changed": true,
+  "training_s": 11.119790000026114,
+  "all_five_controlled_roles_observed": true,
+  "missing_controlled_role_ids": [],
+  "feature_chunks_resident_maximum": 2,
+  "metadata_rows": 8739,
+  "terminal_credits": 5,
+  "deployment": "shadow_only",
+  "controls_device": false,
+  "win_rate_improvement_verified": false,
+  "on_policy_MAPPO_performed": false,
+  "training_majority_action_index": 1,
+  "test_training_majority_accuracy": 0.7207792207792207,
+  "rejection_reasons": [
+    "independent_match_evaluation_missing",
+    "test_direction_nll_regressed"
+  ],
+  "action_exclusions": {
+    "path": "honorai/runs/five-offline-continuation-20261020/action-exclusions.json",
+    "sha256": "a5275f2acdcee2f7c4a15cc9a155959e4efce49207af7fee1dbf84efe932ec08",
+    "excluded_known_actions": 151,
+    "raw_data_or_feature_arrays_removed": false
+  },
+  "checkpoint_sha256": "ae38112e8cebda85d6ebdd7e8ef773715bed2ab2688e35d969301e9b8dc33ae6",
+  "completed_unix_s": 1792848863.7249963,
+  "warm_started": true
+}

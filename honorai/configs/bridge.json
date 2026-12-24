@@ -1,0 +1,16 @@
+{
+  "generations": 50,
+  "collect_games": 4,
+  "eval_games": 20,
+  "max_steps": 6000,
+  "hidden_size": 256,
+  "epochs": 3,
+  "sequence_length": 32,
+  "device": "cpu",
+  "threads": 2,
+  "algorithm": "mappo",
+  "backend": "bridge",
+  "bridge_port": 18765,
+  "curriculum": false,
+  "seed": 20261016
+}

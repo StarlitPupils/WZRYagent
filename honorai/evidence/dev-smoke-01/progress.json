@@ -1,0 +1,32 @@
+{
+  "environment": "mini-arena-v1",
+  "history": [
+    {
+      "generation": 1,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02815012540668249,
+        "entropy": 2.7750532627105713,
+        "approx_kl": 5.713105110771721e-06,
+        "updates": 2
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.0,
+        "win_rate": 0.5,
+        "wilson_95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\dev-smoke-01\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\dev-smoke-01\\policy-r000.pt",
+      "seconds": 0.42088000001967885
+    }
+  ]
+}

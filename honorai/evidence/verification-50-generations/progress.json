@@ -1,0 +1,1340 @@
+{
+  "environment": "mini-arena-v1",
+  "history": [
+    {
+      "generation": 1,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 0,
+      "training": {
+        "updates": 0
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.0,
+        "win_rate": 0.5,
+        "wilson_95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.6252507999888621
+    },
+    {
+      "generation": 2,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 0,
+      "training": {
+        "updates": 0
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.0,
+        "win_rate": 0.5,
+        "wilson_95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.5848220999760088
+    },
+    {
+      "generation": 3,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 1,
+      "training": {
+        "updates": 0
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.0,
+        "win_rate": 0.5,
+        "wilson_95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.6132246000051964
+    },
+    {
+      "generation": 4,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 1,
+      "training": {
+        "updates": 0
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.0,
+        "win_rate": 0.5,
+        "wilson_95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.6054504999774508
+    },
+    {
+      "generation": 5,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 1,
+      "training": {
+        "updates": 0
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.0,
+        "win_rate": 0.5,
+        "wilson_95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.5627662999904715
+    },
+    {
+      "generation": 6,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 5.4582672119140625,
+        "entropy": 5.788647294044495,
+        "approx_kl": 0.002262385140056722,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.0,
+        "win_rate": 0.5,
+        "wilson_95": [
+          0.09452865480086614,
+          0.9054713451991339
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.783004400000209
+    },
+    {
+      "generation": 7,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 5.546480059623718,
+        "entropy": 5.778826951980591,
+        "approx_kl": 0.001888347018393688,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7451025000191294
+    },
+    {
+      "generation": 8,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 1,
+      "training": {
+        "loss": 5.429044127464294,
+        "entropy": 5.728335499763489,
+        "approx_kl": 0.0011566342727746814,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7846805000153836
+    },
+    {
+      "generation": 9,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 5.184519171714783,
+        "entropy": 5.7618019580841064,
+        "approx_kl": 0.0018989563395734876,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7735357000201475
+    },
+    {
+      "generation": 10,
+      "algorithm": "ippo",
+      "teacher": true,
+      "train_blue_wins": 1,
+      "training": {
+        "loss": 5.104217886924744,
+        "entropy": 5.743995666503906,
+        "approx_kl": 0.0017325773733318783,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8129500999930315
+    },
+    {
+      "generation": 11,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.027467530220746994,
+        "entropy": 2.885802924633026,
+        "approx_kl": 7.580518558825133e-05,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8441779999993742
+    },
+    {
+      "generation": 12,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 0.11032672226428986,
+        "entropy": 3.1681963205337524,
+        "approx_kl": 5.690157513527083e-05,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7213386999792419
+    },
+    {
+      "generation": 13,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.023549333214759827,
+        "entropy": 2.715622365474701,
+        "approx_kl": 1.8177927131546312e-05,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7424408000078984
+    },
+    {
+      "generation": 14,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02678830176591873,
+        "entropy": 2.982863426208496,
+        "approx_kl": 5.83603991799464e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.827702299982775
+    },
+    {
+      "generation": 15,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02732500433921814,
+        "entropy": 3.018553376197815,
+        "approx_kl": 1.0976568034948286e-05,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8191897999786306
+    },
+    {
+      "generation": 16,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02732030302286148,
+        "entropy": 2.9564844965934753,
+        "approx_kl": 4.9650670348455606e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8263618999917526
+    },
+    {
+      "generation": 17,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.029936738312244415,
+        "entropy": 3.1075319647789,
+        "approx_kl": 6.8657100769087265e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7415339999715798
+    },
+    {
+      "generation": 18,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.030194617807865143,
+        "entropy": 3.1440078020095825,
+        "approx_kl": 6.223097557267465e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7146173000219278
+    },
+    {
+      "generation": 19,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.029228325933218002,
+        "entropy": 3.00825697183609,
+        "approx_kl": 8.980930090274342e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8521665000007488
+    },
+    {
+      "generation": 20,
+      "algorithm": "ippo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.029796887189149857,
+        "entropy": 2.9782323241233826,
+        "approx_kl": 5.4050237281444424e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.9136583999788854
+    },
+    {
+      "generation": 21,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02957373857498169,
+        "entropy": 2.945393443107605,
+        "approx_kl": 5.7928265562168235e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7971085000026505
+    },
+    {
+      "generation": 22,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02897172048687935,
+        "entropy": 2.9843276143074036,
+        "approx_kl": 7.606670180848596e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 0.5,
+        "win_rate": 0.25,
+        "wilson_95": [
+          0.026676532765647132,
+          0.8021374907895433
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8249509000161197
+    },
+    {
+      "generation": 23,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.030252858996391296,
+        "entropy": 3.061967372894287,
+        "approx_kl": 1.1267140735071735e-05,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8530641999968793
+    },
+    {
+      "generation": 24,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 0.25596678256988525,
+        "entropy": 2.8071329593658447,
+        "approx_kl": 4.3511391254469345e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7568147000274621
+    },
+    {
+      "generation": 25,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.024543926119804382,
+        "entropy": 3.042719542980194,
+        "approx_kl": 5.7835129894101556e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.862901199987391
+    },
+    {
+      "generation": 26,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.021629467606544495,
+        "entropy": 3.0434863567352295,
+        "approx_kl": 6.44177185904482e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7039082000264898
+    },
+    {
+      "generation": 27,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.023600220680236816,
+        "entropy": 3.1926130652427673,
+        "approx_kl": 1.1602416520872794e-05,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8215487000124995
+    },
+    {
+      "generation": 28,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02500772476196289,
+        "entropy": 3.012143909931183,
+        "approx_kl": 7.418543219728235e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7828443000034895
+    },
+    {
+      "generation": 29,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.0276443213224411,
+        "entropy": 2.985110878944397,
+        "approx_kl": 1.0229647301684963e-05,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8597281999827828
+    },
+    {
+      "generation": 30,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.029811814427375793,
+        "entropy": 3.0650448203086853,
+        "approx_kl": 3.679096721498354e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8997394999896642
+    },
+    {
+      "generation": 31,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.030247782357037067,
+        "entropy": 3.0433480739593506,
+        "approx_kl": 3.335625066824832e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7985121999809053
+    },
+    {
+      "generation": 32,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.031954795122146606,
+        "entropy": 3.179302990436554,
+        "approx_kl": 5.820020987812313e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7584471000009216
+    },
+    {
+      "generation": 33,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.028315171599388123,
+        "entropy": 2.8651829957962036,
+        "approx_kl": 2.8911977096868213e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8374729999923147
+    },
+    {
+      "generation": 34,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.028849288821220398,
+        "entropy": 2.894465386867523,
+        "approx_kl": 3.4496187026888947e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7720078999991529
+    },
+    {
+      "generation": 35,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.029995188117027283,
+        "entropy": 3.0101577639579773,
+        "approx_kl": 3.6712735891342163e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.8085771999903955
+    },
+    {
+      "generation": 36,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.028692781925201416,
+        "entropy": 2.881922423839569,
+        "approx_kl": 2.883747200144171e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7420049000065774
+    },
+    {
+      "generation": 37,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.031112417578697205,
+        "entropy": 3.076250731945038,
+        "approx_kl": 4.96022397555862e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.6838131000113208
+    },
+    {
+      "generation": 38,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 0.10804294049739838,
+        "entropy": 3.074323832988739,
+        "approx_kl": 1.0079890614633769e-05,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7130267000175081
+    },
+    {
+      "generation": 39,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 0.10652215778827667,
+        "entropy": 2.9041247367858887,
+        "approx_kl": 3.940239508892773e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.6481733999971766
+    },
+    {
+      "generation": 40,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02219177782535553,
+        "entropy": 3.020924389362335,
+        "approx_kl": 3.6217271315308608e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7269629999937024
+    },
+    {
+      "generation": 41,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02171918749809265,
+        "entropy": 3.011031687259674,
+        "approx_kl": 7.233023865182986e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.6769568000163417
+    },
+    {
+      "generation": 42,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02295905351638794,
+        "entropy": 3.0505325198173523,
+        "approx_kl": 6.335228533771442e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7510248999751639
+    },
+    {
+      "generation": 43,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 0.09297691285610199,
+        "entropy": 2.790110766887665,
+        "approx_kl": 2.6699155739606795e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.677902900002664
+    },
+    {
+      "generation": 44,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.0260334312915802,
+        "entropy": 3.150610089302063,
+        "approx_kl": 4.013627858512336e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7962458999827504
+    },
+    {
+      "generation": 45,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.025623127818107605,
+        "entropy": 3.002063035964966,
+        "approx_kl": 2.7395784911732335e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7218251999875065
+    },
+    {
+      "generation": 46,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02559351921081543,
+        "entropy": 2.8005921244621277,
+        "approx_kl": 3.4272671030066704e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7649832000024617
+    },
+    {
+      "generation": 47,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 0.11077302694320679,
+        "entropy": 3.0626442432403564,
+        "approx_kl": 3.189221047250612e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.6662667000200599
+    },
+    {
+      "generation": 48,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.027909621596336365,
+        "entropy": 2.952219843864441,
+        "approx_kl": 3.375113010406494e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.6684596000122838
+    },
+    {
+      "generation": 49,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": -0.02848494052886963,
+        "entropy": 3.026712954044342,
+        "approx_kl": 2.901256124232532e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.7246372999798041
+    },
+    {
+      "generation": 50,
+      "algorithm": "mappo",
+      "teacher": false,
+      "train_blue_wins": 0,
+      "training": {
+        "loss": 0.09914392232894897,
+        "entropy": 2.896687626838684,
+        "approx_kl": 3.0878931340794225e-06,
+        "updates": 4
+      },
+      "evaluation": {
+        "games": 2,
+        "score": 1.5,
+        "win_rate": 0.75,
+        "wilson_95": [
+          0.19786250921045673,
+          0.9733234672343529
+        ],
+        "illegal_action_rate": 0.0,
+        "opponent": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+        "seed_suite": "fixed-paired-v1"
+      },
+      "promoted": false,
+      "champion": "E:\\honorAI\\runs\\verification-50-generations\\policy-r000.pt",
+      "seconds": 0.6880039000243414
+    }
+  ]
+}

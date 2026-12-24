@@ -1,0 +1,246 @@
+{
+  "schema": "role-lane-orientation-evidence-v1",
+  "source": "honorai/runs/web-five_bot-20261024-185936/capture",
+  "map_key": "kings-canyon-5v5-12.1.1.1",
+  "sampled_frames": 85,
+  "anchor_observations": 19,
+  "sides": [
+    1
+  ],
+  "farm_side_hint": 1,
+  "evidence": [
+    {
+      "slot": "clash",
+      "source_sequence": 2673,
+      "tick_ms": 36102,
+      "position": [
+        51000,
+        0,
+        -50180
+      ],
+      "side": 1,
+      "frame_sha256": "a9ec9976b89e7dc96cfe482d0c16d576f5f9433a06809953a7bc8c81355284da"
+    },
+    {
+      "slot": "clash",
+      "source_sequence": 2753,
+      "tick_ms": 42768,
+      "position": [
+        51000,
+        0,
+        -50180
+      ],
+      "side": 1,
+      "frame_sha256": "c9788b0081bddbd690e80ddf1228f837aaa287441500de50d41fe307dae2b660"
+    },
+    {
+      "slot": "clash",
+      "source_sequence": 2833,
+      "tick_ms": 49368,
+      "position": [
+        48007,
+        0,
+        -49505
+      ],
+      "side": 1,
+      "frame_sha256": "c3ed4646af3ea06322249a61c664150dd1b0ea35d1fe4c97ca14165a7dc49f1d"
+    },
+    {
+      "slot": "clash",
+      "source_sequence": 2913,
+      "tick_ms": 56100,
+      "position": [
+        47943,
+        0,
+        -50084
+      ],
+      "side": 1,
+      "frame_sha256": "b6776ad922102469f69795ec26edf6b64f1fb893428d8709c650e1d278a8e696"
+    },
+    {
+      "slot": "jungle",
+      "source_sequence": 2685,
+      "tick_ms": 36366,
+      "position": [
+        51000,
+        0,
+        -50180
+      ],
+      "side": 1,
+      "frame_sha256": "2185fc3d531fc23ca20b5b6c683ec279e409280cef6501f9692d590dd449df57"
+    },
+    {
+      "slot": "jungle",
+      "source_sequence": 2765,
+      "tick_ms": 43032,
+      "position": [
+        51000,
+        0,
+        -50180
+      ],
+      "side": 1,
+      "frame_sha256": "e0599add0229dc810bbb7ec5bbf1dbfb5a333598264a71373e44ae925e2c734e"
+    },
+    {
+      "slot": "jungle",
+      "source_sequence": 2845,
+      "tick_ms": 49962,
+      "position": [
+        47855,
+        0,
+        -49577
+      ],
+      "side": 1,
+      "frame_sha256": "da11e92fddea8a2e7e9b3cb751af94e6a310840c281d63b508aece58770bb362"
+    },
+    {
+      "slot": "jungle",
+      "source_sequence": 2925,
+      "tick_ms": 56694,
+      "position": [
+        47943,
+        0,
+        -50084
+      ],
+      "side": 1,
+      "frame_sha256": "953a2947de642563df189df5499abd594324eae6b237372355a397971d72eea2"
+    },
+    {
+      "slot": "mid",
+      "source_sequence": 2677,
+      "tick_ms": 35706,
+      "position": [
+        51000,
+        0,
+        -50180
+      ],
+      "side": 1,
+      "frame_sha256": "0536a315c7e470748c68272a76c1803574346d00e30eedcab47233ecc8f30892"
+    },
+    {
+      "slot": "mid",
+      "source_sequence": 2757,
+      "tick_ms": 42438,
+      "position": [
+        51000,
+        0,
+        -50180
+      ],
+      "side": 1,
+      "frame_sha256": "8780e35ef97684d0281959b33e504007db9959d52fa1802c6239adf181f51054"
+    },
+    {
+      "slot": "mid",
+      "source_sequence": 2837,
+      "tick_ms": 49104,
+      "position": [
+        48615,
+        0,
+        -49217
+      ],
+      "side": 1,
+      "frame_sha256": "06bc0a218579789b643e138b3613b65967c0ebf39fab43549d283751bf43b62d"
+    },
+    {
+      "slot": "mid",
+      "source_sequence": 2917,
+      "tick_ms": 55770,
+      "position": [
+        47943,
+        0,
+        -50084
+      ],
+      "side": 1,
+      "frame_sha256": "40192be2fdbd61a002a5b9dafa29b38083fa0128c67caece334cb7c25413c655"
+    },
+    {
+      "slot": "farm",
+      "source_sequence": 2677,
+      "tick_ms": 36366,
+      "position": [
+        51000,
+        0,
+        -50180
+      ],
+      "side": 1,
+      "frame_sha256": "0c50362a83d05875a57ba2dde2d3205ad19467e1e0664efb6dbf9fd5cb3a236c"
+    },
+    {
+      "slot": "farm",
+      "source_sequence": 2757,
+      "tick_ms": 42966,
+      "position": [
+        51000,
+        0,
+        -50180
+      ],
+      "side": 1,
+      "frame_sha256": "9e0a7b9d0187339f2b0d884e4077c9dc34eb725d1548ef407ca6b595b29050a9"
+    },
+    {
+      "slot": "farm",
+      "source_sequence": 2837,
+      "tick_ms": 49698,
+      "position": [
+        47855,
+        0,
+        -49577
+      ],
+      "side": 1,
+      "frame_sha256": "9562e3100c4bd1f524a9bde94727d93e70d5e772214c676e5369f5b5375e97dd"
+    },
+    {
+      "slot": "farm",
+      "source_sequence": 2917,
+      "tick_ms": 56364,
+      "position": [
+        47943,
+        0,
+        -50084
+      ],
+      "side": 1,
+      "frame_sha256": "9500ad4321524b5e0768ffbec5f88f2b956469ddc83345a24f88069ff946ed14"
+    },
+    {
+      "slot": "roam",
+      "source_sequence": 2689,
+      "tick_ms": 36234,
+      "position": [
+        51000,
+        0,
+        -50180
+      ],
+      "side": 1,
+      "frame_sha256": "b3974dc5843eeec6b26eb1df4c407aefe46245e4706607b6a7ba3ac4c16114d0"
+    },
+    {
+      "slot": "roam",
+      "source_sequence": 2849,
+      "tick_ms": 49500,
+      "position": [
+        47855,
+        0,
+        -49577
+      ],
+      "side": 1,
+      "frame_sha256": "409294be9ffd04e233efa8af63f285332422b1fc7007f31523aedf2a6c29541c"
+    },
+    {
+      "slot": "roam",
+      "source_sequence": 2929,
+      "tick_ms": 56166,
+      "position": [
+        47943,
+        0,
+        -50084
+      ],
+      "side": 1,
+      "frame_sha256": "a2e64c6c7e229756ec901b863b71e00c4b11db320f8430b5b1129b26c634eb5f"
+    }
+  ],
+  "orientation_inherits_existing_anchor_semantics": true,
+  "independent_visual_lane_labels_verified": false,
+  "raw_data_changed": false,
+  "device_inputs": 0,
+  "passed": true
+}
